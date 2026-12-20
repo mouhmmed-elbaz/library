@@ -1,0 +1,67 @@
+<!--HEAD-->
+
+<!--BODY-->
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <h1>مكتبة عربية مجانية… تُقرأ على أي نت</h1>
+    <p>كتب من التراث والفكر والأدب، تُقرأ مباشرة من أرشيف الإنترنت، وتلاوات بصوت قرّاء حقيقيين، وحكايات للأطفال. بلا إعلانات وبلا اشتراك وبلا تسجيل.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="view-books">
+    <div class="shead"><h2>الكتب</h2><span class="cnt" id="books-count"></span></div>
+    <div class="chips" id="cats" role="group" aria-label="التصنيفات"></div>
+    <div class="grid" id="books-grid"></div>
+    <button class="btn alt more" id="more" type="button">عرض المزيد</button>
+  </section>
+
+  <section id="view-recit" class="hidden">
+    <div class="shead"><h2>تلاوات القرآن الكريم</h2><span class="cnt" id="rec-count"></span></div>
+    <div class="acts" style="margin:10px 0 4px"><a class="btn" href="mushaf.html">استمع للقرآن كاملًا — ١١٤ سورة</a></div>
+    <p class="note">اختر قارئًا ثم السورة. الصوت يُبث من خدمة mp3quran مباشرة، فالتلاوة تعمل على النت الضعيف بدون تحميل مسبق.</p>
+    <div class="rlist" id="rec-list"></div>
+    <div id="rec-panel" class="hidden">
+      <div class="shead"><h2 id="rec-title">السور</h2><span class="cnt">١١٤ سورة</span></div>
+      <div class="surahgrid" id="surah-grid"></div>
+    </div>
+  </section>
+
+  <section id="view-kids" class="hidden">
+    <div class="shead"><h2>حكايات أطفال</h2><span class="cnt" id="kids-count"></span></div>
+    <div class="grid" id="kids-grid"></div>
+    <button class="btn alt more" id="kids-more" type="button">عرض المزيد</button>
+  </section>
+
+  <section id="view-docs" class="hidden">
+    <div class="shead"><h2>وثائقيات</h2><span class="cnt" id="docs-count"></span></div>
+    <p class="note">أفلام وثائقية عربية من قنوات موثوقة، تُشاهد من مصدرها الأصلي.</p>
+    <div class="grid" id="docs-grid"></div>
+  </section>
+
+  <section id="view-search" class="hidden">
+    <div class="shead"><h2>نتائج البحث</h2><span class="cnt" id="search-count"></span></div>
+    <div id="search-results"></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <h2>عن المكتبة</h2>
+    <p>مكتبة الباز تجمع كتبًا عربية متاحة للقراءة المجانية من <a href="https://archive.org" target="_blank" rel="noopener">أرشيف الإنترنت</a>، وتلاوات من <a href="https://mp3quran.net" target="_blank" rel="noopener">mp3quran</a>، ووثائقيات من قنواتها الأصلية على يوتيوب.</p>
+    <p>لا نستضيف ملفات محمية بحقوق نشر. كل كتاب يعرض مصدره وحالة رخصته، والقراءة تتم من صفحة المصدر نفسها. إن كان كتاب تخصك حقوقه وتريد إزالته، راسلنا ونحذفه فورًا.</p>
+    <p class="credit">مكتبة الباز · <a href="categories.html">كل التصنيفات</a> · <a href="https://mouhmmed-elbaz.github.io/">الموقع الرئيسي</a> · بلا إعلانات وبلا اشتراك</p>
+  </div>
+</footer>
+
+<div class="player hidden" id="player">
+  <button class="x" id="player-close" aria-label="إغلاق المشغل">✕</button>
+  <div class="now"><b id="player-title">—</b><span id="player-sub"></span></div>
+  <audio id="aud" controls preload="none"></audio>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
