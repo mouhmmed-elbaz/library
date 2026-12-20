@@ -7,6 +7,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "_site")
 BASE_URL = "https://mouhmmed-elbaz.github.io/library"
 SITE = "مكتبة الباز"
+VERIFY = ""
 
 CAT_INTRO = {
  "quran": "كتب التفسير وعلوم القرآن: تفاسير كاملة مثل تفسير الطبري والزمخشري والمراغي والمنار، وكتب في التجويد وأسباب النزول وعلوم القرآن.",
@@ -79,11 +80,11 @@ def head(title, desc, canonical, base, extra=""):
 <link rel="manifest" href="%smanifest.webmanifest">
 <link rel="icon" href="%sicon-192.png">
 <link rel="apple-touch-icon" href="%sicon-192.png">
-<link rel="stylesheet" href="%sstyle.css">
+%s<link rel="stylesheet" href="%sstyle.css">
 %s</head>
 <body>
 """ % (esc(title), esc(desc), esc(canonical), SITE, esc(title), esc(desc), esc(canonical),
-       base, base, base, base, extra)
+       base, base, base, VERIFY, base, extra)
 
 
 def header(base, active=""):
@@ -116,20 +117,21 @@ def header(base, active=""):
        t("docs", "وثائقيات", base + "index.html#docs"))
 
 
-FOOTER = """<footer class="site">
+def FOOTER(base=""):
+    return """<footer class="site">
   <div class="wrap">
     <h2>عن المكتبة</h2>
     <p>مكتبة الباز تجمع كتبًا عربية متاحة للقراءة المجانية من <a href="https://archive.org" rel="noopener">أرشيف الإنترنت</a>، وتلاوات من <a href="https://mp3quran.net" rel="noopener">mp3quran</a>، ووثائقيات من قنواتها الأصلية على يوتيوب.</p>
     <p>لا نستضيف ملفات محفوظة الحقوق. كل كتاب يعرض مصدره وحالة رخصته، والقراءة والتحميل يتمّان من صفحة المصدر نفسها. إن كان عمل تخصك حقوقه وتريد إزالته، راسلنا ونحذفه فورًا.</p>
-    <p class="credit">مكتبة الباز · <a href="index.html">الرئيسية</a> · <a href="categories.html">التصنيفات</a> · بلا إعلانات وبلا اشتراك</p>
+    <p class="credit">مكتبة الباز · <a href="%sindex.html">الرئيسية</a> · <a href="%scategories.html">التصنيفات</a> · بلا إعلانات وبلا اشتراك</p>
   </div>
 </footer>
 <script>
-if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('%ssw.js').catch(function(){}); }); }
 </script>
 </body>
 </html>
-"""
+""" % (base, base, base)
 
 
 def short_desc(it, cat_name):
@@ -173,6 +175,12 @@ def write(path, text):
 
 
 def main():
+    global VERIFY
+    vf = os.path.join(ROOT, "google-verification.txt")
+    if os.path.exists(vf):
+        code = open(vf, encoding="utf-8").read().strip()
+        if code:
+            VERIFY = '<meta name="google-site-verification" content="%s">\n' % esc(code)
     cat = json.load(open(os.path.join(ROOT, "data", "catalog.json"), encoding="utf-8"))
     det = json.load(open(os.path.join(ROOT, "data", "details.json"), encoding="utf-8"))
     cats = cat["cats"]
@@ -202,7 +210,7 @@ def main():
         url = "%s/%s" % (BASE_URL, slug)
         pdf = "https://archive.org/download/%s/%s" % (it["id"], d.get("pf", ""))
         src = "https://archive.org/details/%s" % it["id"]
-        read = "reader.html?id=%s&t=%s&pdf=%s" % (it["id"], it["t"], pdf)
+        read = "../reader.html?id=%s&t=%s&pdf=%s" % (it["id"], it["t"], pdf)
         meta = []
         if it.get("p"):
             meta.append(ar(it["p"]) + " صفحة")
@@ -262,7 +270,7 @@ def main():
        esc(long_desc(dict(it, d=d.get("d")), cat_name)), esc(src),
        esc(it.get("li", "")), (' — <a href="%s" rel="noopener">تفاصيل الرخصة</a>' % esc(d["u"])) if d.get("u") else "",
        ('<p>ملاحظة الحقوق كما وردت في المصدر: %s</p>' % esc(d.get("r"))) if d.get("r") else "",
-       relhtml) + FOOTER
+       relhtml) + FOOTER("../")
         page = head(title, desc, url, "../",
                     jsonld(ld) + jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                         {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": BASE_URL + "/"},
@@ -292,7 +300,7 @@ def main():
   </div>
 </div>
 </main>
-""" % (esc(d["yt"]), esc(d["t"]), esc(d["t"]), esc(d["ch"]), esc(d["yt"]), esc(d["ch"])) + FOOTER
+""" % (esc(d["yt"]), esc(d["t"]), esc(d["t"]), esc(d["ch"]), esc(d["yt"]), esc(d["ch"])) + FOOTER("../")
         write("doc/%s.html" % d["yt"], head(title, desc, url, "../", jsonld(ld)) + body)
         urls.append((url, "0.6"))
 
@@ -325,7 +333,7 @@ def main():
 <p class="note">%s</p>
 <div class="grid">%s</div>
 </main>
-""" % (esc(name), ar(len(items)), esc(intro), cards) + FOOTER
+""" % (esc(name), ar(len(items)), esc(intro), cards) + FOOTER("../")
         write("cat/%s.html" % key, head(title, desc, url, "../", jsonld(ld)) + body)
         urls.append((url, "0.8"))
         cat_cards.append('<article class="card"><div class="body" style="padding:16px"><h3 style="font-size:17px"><a href="cat/%s.html">%s</a></h3><p class="by">%s كتابًا</p><p class="mt">%s</p></div></article>'
@@ -336,7 +344,7 @@ def main():
     write("categories.html", head("كل التصنيفات — %s كتابًا في %s تصنيفًا | %s" % (ar(len(books)), ar(len(cats)), SITE),
                                   "تصفّح كل تصنيفات مكتبة الباز: القرآن والتفسير، الحديث، الفقه، التاريخ، الأدب، اللغة، الفلسفة، الموسوعات وغيرها.",
                                   curl, "", jsonld({"@context": "https://schema.org", "@type": "CollectionPage", "name": "تصنيفات مكتبة الباز", "url": curl})) +
-          header("") + '<main class="wrap"><div class="shead"><h2>كل التصنيفات</h2><span class="cnt">%s كتابًا</span></div><div class="grid">%s</div></main>' % (ar(len(books)), "".join(cat_cards)) + FOOTER)
+          header("") + '<main class="wrap"><div class="shead"><h2>كل التصنيفات</h2><span class="cnt">%s كتابًا</span></div><div class="grid">%s</div></main>' % (ar(len(books)), "".join(cat_cards)) + FOOTER(""))
     urls.append((curl, "0.9"))
 
     # ---- home ----
@@ -356,7 +364,7 @@ def main():
     # ---- offline ----
     write("offline.html", head("لا يوجد اتصال — مكتبة الباز", "الصفحة غير متاحة دون اتصال.", BASE_URL + "/offline.html", "",
                                "") + header("") +
-          '<main class="wrap"><p class="empty">لا يوجد اتصال بالإنترنت الآن.<br>الصفحات اللي زرتها قبل كده متاحة من غير نت.</p><p class="empty"><a class="btn" href="index.html">رجوع للمكتبة</a></p></main>' + FOOTER)
+          '<main class="wrap"><p class="empty">لا يوجد اتصال بالإنترنت الآن.<br>الصفحات اللي زرتها قبل كده متاحة من غير نت.</p><p class="empty"><a class="btn" href="index.html">رجوع للمكتبة</a></p></main>' + FOOTER(""))
 
     # ---- manifest + sw + robots + sitemap ----
     manifest = {
