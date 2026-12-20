@@ -99,7 +99,7 @@ def head(title, desc, canonical, base, extra=""):
 <link rel="manifest" href="%smanifest.webmanifest">
 <link rel="icon" href="%sicon-192.png">
 <link rel="apple-touch-icon" href="%sicon-192.png">
-<link rel="stylesheet" href="%sstyle.css">
+<link rel="stylesheet" href="%sstyle.css?v=2">
 %s</head>
 <body class="en">
 """ % (esc(title), esc(desc), esc(canonical), SITE, esc(title), esc(desc), esc(canonical),
@@ -362,7 +362,7 @@ def main():
                 "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
     write("en/manifest.webmanifest", json.dumps(manifest, ensure_ascii=False, indent=1))
-    sw = """const V = 'elbaz-en-v1';
+    sw = """const V = 'elbaz-en-v2';
 const SHELL = ['./', './index.html', './categories.html', './style.css', './offline.html', './icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
