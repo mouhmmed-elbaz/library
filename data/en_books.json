@@ -1164,10 +1164,10 @@
   "d": "A textbook introduction to metaphysics: being and its categories, substance and accident, cause and purpose, with the history of each problem from the Greeks to the moderns."
  },
  "Baheeet.blogspot.com_20160130_1910": {
-  "t": "The Ontology of Language in Martin Heidegger",
-  "a": "Ibrahim Ahmad~",
+  "t": "Ahmad al-Minyawi: Plato's Republic",
+  "a": "Ahmad al-Minyawi~",
   "v": 0,
-  "d": "A study of Heidegger's account of language: how speech discloses being, the place of poetry, and the turn in his later thought toward the word itself."
+  "d": "A study of Plato's Republic: the argument for the just city, the philosopher-king, and the criticisms the dialogue has drawn since."
  },
  "3abd_976": {
   "t": "Usus al-Falsafa",
@@ -1510,5 +1510,1799 @@
   "a": "Muhammad al-Masih~",
   "v": 0,
   "d": "A study of early Qur'an manuscripts: the scripts, the ornament, the dating of the oldest copies, and what their physical features show about how the text was written out."
+ },
+ "hashytsawi": {
+  "t": "Hashiyat al-Sawi 'ala Tafsir al-Jalalayn",
+  "a": "Ahmad al-Sawi al-Maliki (d. 1241/1825)",
+  "v": 1,
+  "d": "A gloss on the Jalalayn commentary: al-Sawi explains the compressed wording, adds the Maliki legal reading where it differs, and settles the grammatical points the base text leaves open."
+ },
+ "zadelmaseer": {
+  "t": "Zad al-Masir fi 'Ilm al-Tafsir",
+  "a": "Ibn al-Jawzi (d. 597/1200)",
+  "v": 1,
+  "d": "A tafsir that stays close to the transmitted reports: for each verse Ibn al-Jawzi gives the occasion, the readings and the sayings of the early generations, and warns against interpretations he considers unsound."
+ },
+ "taawilatquran": {
+  "t": "Ta'wilat al-Qur'an",
+  "a": "Abu Mansur al-Maturidi (d. 333/944)",
+  "v": 1,
+  "d": "One of the earliest complete tafsirs, by the founder of the Maturidi school: it argues the meaning of each verse from the language and the reports, and answers the Mu'tazili and anthropomorphist readings."
+ },
+ "hanafi_01_201507": {
+  "t": "Irshad al-'Aql al-Salim ila Maza ya al-Kitab al-Karim (Tafsir Abi al-Su'ud)",
+  "a": "Abu al-Su'ud al-Imadi (d. 982/1574)",
+  "v": 1,
+  "d": "An Ottoman tafsir prized for its rhetoric: Abu al-Su'ud reads each verse for its eloquence and its legal content, in prose that is itself a model of style."
+ },
+ "ba7r-madid": {
+  "t": "Al-Bahr al-Madid fi Tafsir al-Qur'an al-Majid",
+  "a": "Ibn Ajiba (d. 1224/1809)",
+  "v": 1,
+  "d": "A Sufi tafsir: Ibn Ajiba gives the outward meaning of each passage, then the inward reading the Sufi tradition draws from it, in plain Moroccan prose."
+ },
+ "00152451_201911": {
+  "t": "Al-Kashf wa al-Bayan 'an Tafsir al-Qur'an (Tafsir al-Tha'labi)",
+  "a": "Al-Tha'labi (d. 427/1035)",
+  "v": 1,
+  "d": "A large early tafsir built on the reports: the occasions of revelation, the sayings of the Companions and Successors, and the readings, gathered with their chains."
+ },
+ "alhelawy03": {
+  "t": "Tafsir al-Sha'rawi (Khawatir hawla al-Qur'an)",
+  "a": "Muhammad Mutawalli al-Sha'rawi (d. 1419/1998)",
+  "v": 1,
+  "d": "The Egyptian preacher's reflections on the Qur'an, transcribed from his lessons: the meaning of each passage opened up through the language, the image and the everyday life of the reader."
+ },
+ "0975719": {
+  "t": "Mahasin al-Ta'wil (Tafsir al-Qasimi)",
+  "a": "Jamal al-Din al-Qasimi (d. 1332/1914)",
+  "v": 1,
+  "d": "A modern tafsir from Damascus: al-Qasimi weighs the reports, rejects the Israelite legends, and reads the text through the language and the purposes of the law."
+ },
+ "BahrMuhit": {
+  "t": "Al-Bahr al-Muhit fi al-Tafsir",
+  "a": "Abu Hayyan al-Andalusi (d. 745/1344)",
+  "v": 1,
+  "d": "A tafsir built on grammar and rhetoric: Abu Hayyan parses each verse, explains the readings and the figures of speech, and argues with the grammarians who came before him."
+ },
+ "3awn-alra7man": {
+  "t": "'Awn al-Rahman fi Tafsir al-Qur'an",
+  "a": "Sulayman ibn Ibrahim al-Lahim~",
+  "v": 0,
+  "d": "A teaching tafsir: each passage is explained in plain Arabic, with the vocabulary, the occasion and the lessons set out in numbered points for the student."
+ },
+ "tafsir-tebyan": {
+  "t": "Al-Tibyan fi Tafsir al-Qur'an",
+  "a": "Abu Ja'far al-Tusi (d. 460/1067)",
+  "v": 1,
+  "d": "The major Twelver Shia tafsir: al-Tusi works through the Qur'an with the readings, the language and the reports of the Imams and their companions."
+ },
+ "TghreebQuranSaqr": {
+  "t": "Tafsir Gharib al-Qur'an",
+  "a": "Abdullah ibn Muslim ibn Qutayba (d. 276/889)~",
+  "v": 0,
+  "d": "A lexical tafsir of the difficult words of the Qur'an: the rare vocabulary explained from Arabic usage and poetry, so that the reader can follow the text without a dictionary."
+ },
+ "citir": {
+  "t": "Sharh 'Ilal al-Tirmidhi (Ibn Rajab)",
+  "a": "Ibn Rajab al-Hanbali (d. 795/1393)",
+  "v": 1,
+  "d": "A commentary on the chapter of hidden defects in al-Tirmidhi's Sunan: Ibn Rajab explains how a chain can look sound and still be flawed, with examples."
+ },
+ "almo3gam-alkaber-lel-tabrani": {
+  "t": "Al-Mu'jam al-Kabir",
+  "a": "Sulayman al-Tabarani (d. 360/971)",
+  "v": 1,
+  "d": "Al-Tabarani's great collection arranged by narrator: the reports of each Companion and his students, with the chains, which makes it a basic source for early transmission."
+ },
+ "kenoz_reyad_salheen": {
+  "t": "Kunuz Riyad al-Salihin",
+  "a": "Mahmud al-Maghribi~",
+  "v": 0,
+  "d": "A commentary on Riyad al-Salihin: each hadith explained for its vocabulary, its chain and the practice it recommends, with the lessons drawn out for the reader."
+ },
+ "jame3osoul9": {
+  "t": "Jami' al-Usul al-Tis'a min al-Sunna al-Mutahhara",
+  "a": "A collective work under Salih Ahmad al-Shami~",
+  "v": 0,
+  "d": "A compilation that gathers the nine principal hadith collections in one order by subject, with the chains and the rulings, made for reference rather than reading."
+ },
+ "bensaoud_gmail_8": {
+  "t": "Jami' al-'Ulum wa al-Hikam",
+  "a": "Ibn Rajab al-Hanbali (d. 795/1393)",
+  "v": 1,
+  "d": "A commentary on fifty hadith that gather the core of the religion: for each, the vocabulary, the legal content and the principles it establishes, in the author's careful Hanbali reading."
+ },
+ "alkafi-8": {
+  "t": "Al-Kafi",
+  "a": "Al-Kulayni (d. 329/941)",
+  "v": 1,
+  "d": "One of the four canonical Twelver Shia collections of reports: the sections on belief, law and ethics, arranged by chapter, with the chains of the Imams' tradition."
+ },
+ "kfdrts": {
+  "t": "Al-Kamil fi Du'afa' al-Rijal",
+  "a": "Abdullah ibn Adi (d. 365/976)",
+  "v": 1,
+  "d": "A dictionary of weak transmitters: for each, the reports that tell against him, the scholars who accepted or rejected him, and the judgment the author reaches."
+ },
+ "a1714n": {
+  "t": "Khalq Af'al al-'Ibad",
+  "a": "Muhammad ibn Isma'il al-Bukhari (d. 256/870)",
+  "v": 1,
+  "d": "Al-Bukhari's treatise on the createdness of human acts: the reports and arguments against the Jahmiyya, and his statement of how God's creation and man's action relate."
+ },
+ "tdrebrawi-awwama": {
+  "t": "Tadrib al-Rawi fi Sharh Taqrib al-Nawawi",
+  "a": "Jalal al-Din al-Suyuti (d. 911/1505)",
+  "v": 1,
+  "d": "A commentary on al-Nawawi's primer in hadith terminology: the kinds of report, the conditions of authenticity, and the rules of transmission, explained with examples."
+ },
+ "lisanmizan": {
+  "t": "Lisan al-Mizan",
+  "a": "Ibn Hajar al-Asqalani (d. 852/1449)",
+  "v": 1,
+  "d": "Ibn Hajar's revision of al-Dhahabi's Mizan al-I'tidal: a dictionary of transmitters criticised by the scholars, with the reports against them and the author's verdict."
+ },
+ "lionsunna_TAKMELAT_FATHU_ELMULHIM": {
+  "t": "Takmilat Fath al-Mulhim",
+  "a": "Muhammad Taqi al-Uthmani (contemporary)",
+  "v": 1,
+  "d": "The continuation of the commentary on Sahih Muslim: the remaining chapters explained for their chains, their law and the disputes of the schools, by a modern Hanafi scholar."
+ },
+ "4_20191219": {
+  "t": "Al-Jami' al-Kamil fi al-Hadith al-Sahih al-Shamil",
+  "a": "A compilation of sound reports~",
+  "v": 0,
+  "d": "A collection that gathers the reports judged sound across the collections and arranges them by subject, with the sources of each."
+ },
+ "elaldar": {
+  "t": "Al-'Ilal al-Warida fi al-Ahadith al-Nabawiyya",
+  "a": "Al-Daraqutni (d. 385/995)",
+  "v": 1,
+  "d": "Al-Daraqutni's examination of hidden defects in hadith: the chains that appear sound and are not, with the evidence for each judgment."
+ },
+ "20200924_20200924_0302": {
+  "t": "Manhaj al-Naqd fi 'Ulum al-Hadith",
+  "a": "Nur al-Din Itr (contemporary)",
+  "v": 1,
+  "d": "A modern introduction to hadith criticism: how the scholars tested chains, the terminology they used, and the method behind the judgments of sound and weak."
+ },
+ "2Rafden": {
+  "t": "'Ulum al-Sunna",
+  "a": "Author not stated in the source copy",
+  "v": 1,
+  "d": "A course in the sciences of hadith: the classification of reports, the criticism of chains, and the literature of the field, with the terms defined as they arise."
+ },
+ "ansalfahd2014_gmail_20160423_1754": {
+  "t": "Ikhtisar 'Ulum al-Hadith",
+  "a": "Ibn Kathir (d. 774/1373)",
+  "v": 1,
+  "d": "Ibn Kathir's abridgement of the Muqaddima of Ibn al-Salah: the terminology of hadith in short chapters, with the definitions and examples a student needs."
+ },
+ "Jam3_Sahyhyn_5": {
+  "t": "Al-Jam' bayn al-Sahihayn",
+  "a": "Isma'il ibn al-Athir al-Jazari (d. 606/1209)~",
+  "v": 0,
+  "d": "The hadith of Bukhari and Muslim brought together with the repetitions removed, so that a report appearing in both is given once, with its sources noted."
+ },
+ "ta9asa": {
+  "t": "Ta'zim Qadr al-Salat",
+  "a": "Muhammad ibn Nasr al-Marwazi (d. 294/906)",
+  "v": 1,
+  "d": "A book on the standing of prayer: the reports on its obligation, its reward and the punishment of neglect, with the chains and the author's comments."
+ },
+ "Ekmal_Ekmal_Almulim_pdf_islamic_book": {
+  "t": "Ikmal al-Mu'lim bi-Fawa'id Muslim",
+  "a": "Al-Qadi Iyad (d. 544/1149)",
+  "v": 1,
+  "d": "Al-Qadi Iyad's commentary on Sahih Muslim: the language of the reports, the names in the chains, and the legal points, in the Maliki reading of the text."
+ },
+ "hanafi_20": {
+  "t": "Umdat al-Qari Sharh Sahih al-Bukhari",
+  "a": "Badr al-Din al-Ayni (d. 855/1451)",
+  "v": 1,
+  "d": "A long Hanafi commentary on Sahih al-Bukhari: the chains, the wording, the law, and the arguments with the other schools, chapter by chapter."
+ },
+ "ManaqibAmiralMomeninAli-Meqazeli": {
+  "t": "Manaqib Amir al-Mu'minin Ali ibn Abi Talib",
+  "a": "Al-Maghazili (d. 483/1090)",
+  "v": 1,
+  "d": "A collection of reports on the virtues of Ali: the traditions gathered by a Shafi'i scholar of Baghdad, with their chains, in the tradition of the manaqib literature."
+ },
+ "KifayatoTalib": {
+  "t": "Kifayat al-Talib fi Manaqib Ali ibn Abi Talib",
+  "a": "Muhammad ibn Yusuf al-Kanji (d. 658/1260)",
+  "v": 1,
+  "d": "A Shafi'i scholar's collection of the reports in praise of Ali, arranged by topic, with the chains given for each."
+ },
+ "Manhal_Zoulala": {
+  "t": "Al-Manahil al-Zulala fi Sharh wa Adillat al-Risala",
+  "a": "Abu Sulayman al-Mukhtar~",
+  "v": 0,
+  "d": "A commentary on Ibn Abi Zayd's al-Risala, the Maliki primer: the rulings explained and their evidences given, for students in the Maghribi tradition."
+ },
+ "Mouram_Moujtadi": {
+  "t": "Muram al-Mujtadi min Sharh Kifaf al-Mubtadi",
+  "a": "Muhammad al-Hasan ibn Ahmad~",
+  "v": 0,
+  "d": "A commentary on the versified Maliki primer al-Kifaf: the lines parsed and the rulings they carry explained, in the Mauritanian teaching style."
+ },
+ "mrshd-alzwar-aly-qbwr-alab-abn-1-ar_ptiff": {
+  "t": "Murshid al-Zuwwar ila Qubur al-Abrar",
+  "a": "Ibn al-Zayyat al-Tadili (d. 627/1230)~",
+  "v": 0,
+  "d": "A guide to the tombs of the righteous in Egypt and the Maghrib: the lives of the saints buried in each place, and the practices of visiting them."
+ },
+ "1_20190723_201907": {
+  "t": "Tanqudat al-Albani al-Wadiha",
+  "a": "Hasan al-Saqqaf (contemporary)~",
+  "v": 0,
+  "d": "A critique of al-Albani's judgments on hadith: the author takes a series of his rulings and argues, report by report, that they are mistaken."
+ },
+ "CharhTelemcani": {
+  "t": "Sharh Miftah al-Wusul ila Bina' al-Furu' 'ala al-Usul",
+  "a": "Abu al-Tayyib Mawlud al-Sarir~",
+  "v": 0,
+  "d": "A commentary on al-Shatibi's short treatise on legal theory: how the branches of law are built on its principles, explained for the Maliki student."
+ },
+ "ZadSalek": {
+  "t": "Zad al-Salik Sharh Ashal al-Masalik",
+  "a": "Bay Bal'alam al-Shinqiti~",
+  "v": 0,
+  "d": "A commentary on a versified Maliki primer: the lines of the poem explained, the rulings set out, and the evidences given for each."
+ },
+ "hanafi_20150707_1246": {
+  "t": "Usul al-Ifta' wa Adabuhu",
+  "a": "Muhammad Taqi al-Uthmani (contemporary)",
+  "v": 1,
+  "d": "A manual on giving legal opinion: who may give a fatwa, how a question is researched, and the etiquette of the mufti, written by a leading Hanafi scholar."
+ },
+ "Ghoryani": {
+  "t": "Mudawwanat al-Fiqh al-Maliki wa Adillatuhu",
+  "a": "Al-Sadiq Abd al-Rahman al-Gharyani~",
+  "v": 0,
+  "d": "A Maliki fiqh compendium with the evidences: each ruling given with its proof from the Qur'an, the reports and the practice of Medina, in the order of the classical manuals."
+ },
+ "20201206_20201206_1851": {
+  "t": "Nur al-Anwar fi Sharh al-Manar",
+  "a": "Mulla Jiyun (d. 1130/1718)~",
+  "v": 0,
+  "d": "A Hanafi commentary on al-Nasafi's al-Manar in legal theory: the principles explained and argued, which made it a standard text in the Indian madrasas."
+ },
+ "ta3lel_ala7kam": {
+  "t": "Ta'lil al-Ahkam",
+  "a": "Muhammad Mustafa Shalabi (d. 1401/1981)~",
+  "v": 0,
+  "d": "A study of how rulings are traced to their causes: the reasoning behind the law, the kinds of occasion, and the debates over analogy and its extension."
+ },
+ "attbyan-aadab.alqran": {
+  "t": "Al-Tibyan fi Adab Hamalat al-Qur'an",
+  "a": "Yahya ibn Sharaf al-Nawawi (d. 676/1277)",
+  "v": 1,
+  "d": "A book on the etiquette of those who carry the Qur'an: how it is read, memorised and taught, and the manners expected of the reciter and the student."
+ },
+ "a1211n": {
+  "t": "Legal Maxims in al-Shafi'i's Kitab al-Umm",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of the legal maxims contained in al-Shafi'i's al-Umm: the principles the rulings rest on, gathered from the text and set out as rules."
+ },
+ "Tabyne": {
+  "t": "Tabyin al-Masalik Sharh Tadrib al-Salik",
+  "a": "Muhammad al-Shaybani~",
+  "v": 0,
+  "d": "A commentary on a Maliki primer: the rulings explained in order, with the evidence and the points where the school's practice differs from the literal reports."
+ },
+ "a2255n": {
+  "t": "Al-Nawawi's Positions Where He Departed from the Shafi'i School",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of the questions where al-Nawawi chose a position against the dominant Shafi'i view: the cases, his arguments, and the later scholars who followed him."
+ },
+ "moumjad": {
+  "t": "Al-Ta'liq al-Mumajjad 'ala Muwatta' al-Imam Muhammad",
+  "a": "Abu al-Hasanat Abd al-Hayy al-Laknawi (d. 1304/1886)",
+  "v": 1,
+  "d": "A Hanafi commentary on Muhammad al-Shaybani's transmission of the Muwatta': the reports and the Hanafi positions they support, with the differences from Malik's text."
+ },
+ "EghdolDorarFiAkhbareMontazar": {
+  "t": "'Iqd al-Durar fi Akhbar al-Muntazar",
+  "a": "Yusuf ibn Yahya al-Maqdisi (d. 685/1286)~",
+  "v": 0,
+  "d": "A collection of the reports on the awaited Mahdi: the signs, the lineage and the events foretold, gathered from the hadith literature."
+ },
+ "hanafi_20150711_1526": {
+  "t": "Adab al-Ikhtilaf fi Masa'il al-'Ilm wa al-Din",
+  "a": "Muhammad Awwama (contemporary)",
+  "v": 1,
+  "d": "A book on disagreeing well: why the scholars differed, how far the difference may go, and the manners the tradition expects of those who dispute a ruling."
+ },
+ "Istegnaa": {
+  "t": "Al-Istighna' fi Ahkam al-Istithna'",
+  "a": "Shihab al-Din al-Qarafi (d. 684/1285)",
+  "v": 1,
+  "d": "A Maliki treatise on exception in legal language: when a general statement may be restricted, the forms the exception takes, and the disputes over each."
+ },
+ "20240709_20240709_1813": {
+  "t": "Ghayat al-Wusul ila Sharh Lubb al-Usul",
+  "a": "A commentator on al-Mahalli's Lubb al-Usul~",
+  "v": 0,
+  "d": "A commentary on a Shafi'i compendium of legal theory: the rules explained with their evidences, in the compact form used for teaching."
+ },
+ "alfwaed_alsmya": {
+  "t": "Al-Fawa'id al-Samiyya fi Sharh Nazm al-Fara'id al-Saniyya",
+  "a": "A commentator on the versified usul primer~",
+  "v": 0,
+  "d": "A commentary on a versified treatise of legal theory: the lines parsed, the technical terms defined, and the principles set out in order."
+ },
+ "2_20201121_20201121_1558": {
+  "t": "Usul al-Kafi",
+  "a": "Al-Kulayni (d. 329/941)",
+  "v": 1,
+  "d": "The opening book of al-Kafi: the Twelver Shia reports on the foundations of belief and the authority of knowledge, arranged by chapter with their chains."
+ },
+ "20240222_20240222_1233": {
+  "t": "Sharh al-Usul min 'Ilm al-Usul",
+  "a": "Muhammad ibn Salih al-Uthaymin (d. 1421/2001)",
+  "v": 1,
+  "d": "Lessons on a short Hanbali treatise in legal theory: each principle explained in plain language, with examples and the disagreements noted."
+ },
+ "04-60779": {
+  "t": "Al-Kashif 'an al-Mahsul fi 'Ilm al-Usul",
+  "a": "Mahmud al-Isfahani (d. 749/1348)~",
+  "v": 0,
+  "d": "A summary of al-Razi's al-Mahsul in legal theory: the arguments condensed and the positions of the schools recorded, made for students who need the substance quickly."
+ },
+ "lis01806": {
+  "t": "Usul al-Tafkir al-Nahwi",
+  "a": "Ali Abu al-Makarim (contemporary)",
+  "v": 1,
+  "d": "A study of the reasoning behind Arabic grammar: the principles the grammarians worked from, the causes they assigned to the rules, and the logic of the system."
+ },
+ "sehsy786_gmail_20160208_1459": {
+  "t": "Al-Manhaj al-Sawi Sharh Usul Tariqat al-Sada Al Ba Alawi",
+  "a": "A commentator on the Ba Alawi path~",
+  "v": 0,
+  "d": "A commentary on the principles of the Ba Alawi spiritual path: the rules of the discipline, its etiquette, and the chain of its teachers."
+ },
+ "bdai_fwaid": {
+  "t": "Bada'i al-Fawa'id",
+  "a": "Ibn Qayyim al-Jawziyya (d. 751/1350)",
+  "v": 1,
+  "d": "Notes and reflections on legal theory and its applications: Ibn al-Qayyim's observations on the sources, the reasoning of the jurists, and the purposes behind the rulings."
+ },
+ "20200303_20200303_1928": {
+  "t": "Usul al-Fiqh al-Islami",
+  "a": "Wahba al-Zuhayli (d. 1436/2015)",
+  "v": 1,
+  "d": "A university course in legal theory: the sources, the methods of derivation and the comparison with modern statute law, with summaries at the end of each section."
+ },
+ "20240212_20240212_1532": {
+  "t": "Sharh Manzumat Usul al-Fiqh wa Qawa'iduhu",
+  "a": "Muhammad ibn Salih al-Uthaymin (d. 1421/2001)",
+  "v": 1,
+  "d": "A commentary on a versified summary of legal theory: each line of the poem explained, with the rule it states and the evidence behind it."
+ },
+ "ozkorallh_20181028": {
+  "t": "Al-Ahwal al-Shakhsiyya",
+  "a": "Muhammad Abu Zahra (d. 1394/1974)",
+  "v": 1,
+  "d": "A comparative study of personal status law: marriage, divorce, inheritance and guardianship across the schools, with the modern codifications set beside them."
+ },
+ "jaame3asrar": {
+  "t": "Jami' al-Asrar fi Sharh al-Manar",
+  "a": "Al-Kaki al-Hanafi (d. 749/1348)~",
+  "v": 0,
+  "d": "A Hanafi commentary on al-Nasafi's al-Manar in legal theory: the principles argued in detail, with the positions of the other schools answered."
+ },
+ "mounirmanaa90_gmail_20170918_2237": {
+  "t": "Usul al-Din",
+  "a": "Abd al-Qahir al-Baghdadi (d. 429/1037)",
+  "v": 1,
+  "d": "A concise statement of Ash'ari theology by al-Baghdadi: the proofs for God and prophecy, the attributes, and the refutation of the sects, in the form of a creed."
+ },
+ "taj-al3arous-sakandari": {
+  "t": "Taj al-'Arus al-Hawi li-Tahdhib al-Nufus",
+  "a": "Ibn Ata' Allah al-Sakandari (d. 709/1309)",
+  "v": 1,
+  "d": "A Sufi work on the discipline of the soul: the stations of the path, the vices to be uprooted and the virtues to be acquired, with the sayings of the masters."
+ },
+ "nouranwar": {
+  "t": "Nur al-Anwar Sharh al-Manar fi Usul al-Fiqh",
+  "a": "A Hanafi commentator~",
+  "v": 0,
+  "d": "A commentary on al-Nasafi's al-Manar: the principles of the Hanafi school explained with their arguments and the glosses of the later scholars."
+ },
+ "tsheel_alw9ol_ela_3elm_alo9ol": {
+  "t": "Tashil al-Wusul ila 'Ilm al-Usul",
+  "a": "Muhammad Abd al-Rahman Id~",
+  "v": 0,
+  "d": "An introduction to legal theory for beginners: the sources, the categories of ruling and the methods of derivation, set out in short numbered sections."
+ },
+ "Mkhtsr-Rawdah": {
+  "t": "Mukhtasar al-Rawda (al-Bulbul fi Usul al-Fiqh)",
+  "a": "Najm al-Din al-Tufi (d. 716/1316)",
+  "v": 1,
+  "d": "An abridgement of Ibn Qudama's Rawdat al-Nazir in Hanbali legal theory: the principles condensed, with the author's own preferences marked."
+ },
+ "dr_944_201508": {
+  "t": "The Authority of Vision among the Legal Theorists",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of dreams and visions as evidence in law: where the theorists accepted them, where they refused, and how the question was argued in the classical texts."
+ },
+ "wosol": {
+  "t": "Al-Wajiz fi Usul al-Fiqh",
+  "a": "Abd al-Karim Zaydan (d. 1435/2014)",
+  "v": 1,
+  "d": "A concise textbook of legal theory: the sources and the methods of derivation, with examples and questions for the student at the end of each chapter."
+ },
+ "fresh_soul2030_yahoo_20170628_1509": {
+  "t": "Sharh Taqrib al-Tadmuriyya",
+  "a": "A commentator on Ibn Taymiyya's creed~",
+  "v": 0,
+  "d": "A commentary on Ibn Taymiyya's al-Tadmuriyya: the doctrine of the names and attributes explained, with the author's argument against the theological schools."
+ },
+ "abou_119": {
+  "t": "Al-Hidaya al-Rashida Sharh al-Bidaya fi al-Aqida",
+  "a": "A commentator on al-Ghazali's creed~",
+  "v": 0,
+  "d": "A commentary on a short creed attributed to al-Ghazali: the articles of belief explained in order, with the evidence for each."
+ },
+ "ozkorallh_20181027_2024": {
+  "t": "Sharh al-Aqidah al-Tahawiyya (al-Turki edition)",
+  "a": "A critical edition with commentary",
+  "v": 1,
+  "d": "Al-Tahawi's creed with a modern critical edition of its text and a commentary: the manuscripts collated, the variants recorded, and the doctrine explained."
+ },
+ "mottoon": {
+  "t": "Mutun Talib al-'Ilm",
+  "a": "Collected and edited by Abd al-Muhsin al-Qasim~",
+  "v": 0,
+  "d": "A graded set of the memorised primers a student of the religious sciences works through: creed, grammar, legal theory and hadith terminology, in one collection."
+ },
+ "shar7-fat7-almageed-alfawzan": {
+  "t": "Sharh Fath al-Majid (Sharh Kitab al-Tawhid)",
+  "a": "Salih al-Fawzan (contemporary)",
+  "v": 1,
+  "d": "A commentary on the explanation of Kitab al-Tawhid: the chapters read through the verses and reports, with the practical conclusions drawn out."
+ },
+ "ahbab_20160219_0924": {
+  "t": "'Awn al-Murid li-Sharh Jawharat al-Tawhid",
+  "a": "Abd al-Karim Tattan~",
+  "v": 0,
+  "d": "A commentary on al-Laqani's versified creed: the lines explained, the Ash'ari doctrine set out, and the terms defined for the student."
+ },
+ "ozaaloza_gmail_20140116": {
+  "t": "Taysir al-'Aziz al-Hamid fi Sharh Kitab al-Tawhid",
+  "a": "Sulayman ibn Abd Allah ibn Abd al-Wahhab~",
+  "v": 0,
+  "d": "A commentary on Kitab al-Tawhid from within the Najdi school: each chapter explained with its verses and reports, and the practices it warns against identified."
+ },
+ "20231016_20231016_0706": {
+  "t": "Sharh al-Aqidah al-Wasitiyya",
+  "a": "Muhammad ibn Salih al-Uthaymin (d. 1421/2001)",
+  "v": 1,
+  "d": "Lessons on Ibn Taymiyya's creed: each article explained in plain language, with the evidences and the answers to the objections of the theologians."
+ },
+ "xboxgamer-4583": {
+  "t": "Kitab al-Tawhid (Ibn Khuzayma)",
+  "a": "Ibn Khuzayma (d. 311/924)",
+  "v": 1,
+  "d": "An early collection of reports on divine unity: the attributes, the vision of God and the refutation of the Jahmiyya, gathered with their chains."
+ },
+ "a1073n": {
+  "t": "Sharh Kitab al-Tawhid",
+  "a": "Abdullah ibn Humayd (d. 1402/1982)~",
+  "v": 0,
+  "d": "A commentary on Kitab al-Tawhid: the chapters explained with the reports behind them, in the teaching style of the Najdi scholars."
+ },
+ "NokhbatAl-laaly": {
+  "t": "Nukhbat al-La'ali Sharh Bid' al-Amali",
+  "a": "Muhammad Sulayman al-Halabi~",
+  "v": 0,
+  "d": "A commentary on the versified creed Bid' al-Amali: the lines of the poem explained, with the Ash'ari doctrine they summarise."
+ },
+ "akida1_201504": {
+  "t": "Al-Aqida Awwalan",
+  "a": "Abu al-Bara'~",
+  "v": 0,
+  "d": "A first book on creed written for new readers: the pillars of belief explained simply, with the common questions answered."
+ },
+ "tadmuriyah": {
+  "t": "Sharh al-Aqidah al-Tadmuriyya",
+  "a": "Abd al-Aziz al-Burak~",
+  "v": 0,
+  "d": "A commentary on Ibn Taymiyya's al-Tadmuriyya: the doctrine of the attributes explained, and the method of the Salaf set against that of the theologians."
+ },
+ "AAlexandrina-150817": {
+  "t": "Al-Milal wa al-Nihal (another copy)",
+  "a": "Abu al-Fath al-Shahrastani (d. 548/1153)",
+  "v": 1,
+  "d": "A second copy of al-Shahrastani's survey of religions and sects, useful for comparing the printed editions of the text."
+ },
+ "BBib-Alex-10240": {
+  "t": "Al-Milal wa al-Nihal (vol. 2)",
+  "a": "Abu al-Fath al-Shahrastani (d. 548/1153)",
+  "v": 1,
+  "d": "The second volume of al-Shahrastani's survey: the Islamic schools, the philosophers and the pre-Islamic creeds, each described in its own terms."
+ },
+ "Sirat_Ibn_Ishaq": {
+  "t": "Al-Sira al-Nabawiyya (Ibn Ishaq)",
+  "a": "Muhammad ibn Ishaq (d. 150/767)",
+  "v": 1,
+  "d": "The earliest surviving full biography of the Prophet, in the recension of Ibn Hisham: the campaigns, the letters and the poetry of each episode."
+ },
+ "TahthibSiratIbnHisham": {
+  "t": "Tahdhib Sirat Ibn Hisham",
+  "a": "An abridgement of Ibn Hisham's Sira",
+  "v": 1,
+  "d": "A shortened Ibn Hisham: the narrative kept, the long chains and the poetry reduced, for readers who want the life without the full apparatus."
+ },
+ "sahih_Musaffa": {
+  "t": "Al-Sahih al-Musaffa min Sirat al-Nabi al-Mustafa",
+  "a": "A compilation from sound reports~",
+  "v": 0,
+  "d": "A biography built only on authenticated reports: the events in order, with the source of each report cited beside it."
+ },
+ "20241220_20241220_1811": {
+  "t": "Sirat Khatam al-Nabiyyin",
+  "a": "Abu al-Hasan al-Nadwi~",
+  "v": 0,
+  "d": "A life of the Prophet written in the Indian scholarly tradition: the events set in their historical context, with attention to the lessons for the present."
+ },
+ "SiratOmar": {
+  "t": "The Legendary and the Real in the Life of Umar ibn al-Khattab",
+  "a": "A modern critical study~",
+  "v": 0,
+  "d": "A study that separates the reports about Umar that rest on evidence from the stories that grew up around him, with the sources weighed one by one."
+ },
+ "OmarB.lkhatab": {
+  "t": "Umar ibn al-Khattab: His Character and His Age",
+  "a": "Ali Muhammad al-Sallabi (contemporary)",
+  "v": 1,
+  "d": "A biography of the second caliph that sets his life against the conquests and the administration of the early state, with the lessons drawn for government."
+ },
+ "nesaa_hawla_al-rrasoul": {
+  "t": "Women around the Messenger",
+  "a": "Sami Anwar Jud~",
+  "v": 0,
+  "d": "Accounts of the women of the Prophet's household and generation: their lives, their positions and what the reports record of their speech and action."
+ },
+ "sira_2206": {
+  "t": "Is'af al-Raghibin fi Sirat al-Mustafa wa Fada'il Ahl Baytihi al-Tahirin",
+  "a": "Muhammad al-Sabban (d. 1206/1792)~",
+  "v": 0,
+  "d": "A late biographical work: the life of the Prophet followed by the virtues of his family, written in the devotional style of the eighteenth century."
+ },
+ "15896": {
+  "t": "Rawdat al-Anwar fi Sirat al-Nabi al-Mukhtar",
+  "a": "Safiyy al-Rahman al-Mubarakfuri (d. 1427/2006)",
+  "v": 1,
+  "d": "The life of the Prophet in a narrative arranged for teaching: the events in sequence, with the sources and the lessons, by the author of al-Rahiq al-Makhtum."
+ },
+ "benaissa_20170204": {
+  "t": "Sirat al-Amir Abd al-Qadir",
+  "a": "A historical study~",
+  "v": 0,
+  "d": "The life of Abd al-Qadir al-Jaza'iri: his resistance to the French conquest, his state in the interior, and his years of exile."
+ },
+ "rhtdsa": {
+  "t": "Al-Rasul: His Life and the Development of the Islamic Call in His Age",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A biography that reads the Prophet's life as a history of a movement: the stages of the call, the opposition it met, and the institutions it built."
+ },
+ "O.B.Affan": {
+  "t": "Taysir al-Karim al-Mannan fi Sirat Uthman ibn Affan",
+  "a": "Ali Muhammad al-Sallabi (contemporary)",
+  "v": 1,
+  "d": "A biography of the third caliph: his life, his caliphate, the expansion of the state and the crisis that ended it, with the reports weighed."
+ },
+ "siyrt-alsltan-jalalaldiyn": {
+  "t": "Sirat al-Sultan Jalal al-Din Mankubirti",
+  "a": "Al-Nasawi (d. 647/1249)",
+  "v": 1,
+  "d": "The life of the last Khwarazmshah by his own secretary: the campaigns against the Mongols, the flight west, and the collapse of the dynasty, told by a witness."
+ },
+ "sira_wthikriyaat": {
+  "t": "Sira wa-Dhikrayat: Eighty Years",
+  "a": "Naji Shawkat (d. 1980)~",
+  "v": 0,
+  "d": "The memoirs of an Iraqi statesman: eighty years of public life, from the late Ottoman period through the mandates to the modern state."
+ },
+ "emad_emaddin": {
+  "t": "Sirat Dr. Imad al-Din Khalil (vol. 2)",
+  "a": "A biographical work~",
+  "v": 0,
+  "d": "The second volume of a biography of the historian Imad al-Din Khalil: his life, his writings on Islamic history, and the scholars he worked with."
+ },
+ "dr_159": {
+  "t": "The Four Models of the Prophet's Conduct in Coexistence",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of four cases from the Prophet's life that show how he dealt with non-Muslims: the treaties, the neighbours, the delegations and the defeated."
+ },
+ "aabotreka18_yahoo_20190324": {
+  "t": "Mufakkirat al-Sira al-Nabawiyya",
+  "a": "A teaching aid~",
+  "v": 0,
+  "d": "A study notebook on the prophetic biography: the events in outline with dates and places, made for revision rather than reading."
+ },
+ "nasai_yopmail_02": {
+  "t": "Al-Lu'lu' al-Maknun fi Sirat al-Nabi al-Ma'mun",
+  "a": "Musa al-Azmi~",
+  "v": 0,
+  "d": "A modern biography in narrative form: the Meccan and Medinan years told scene by scene, with the sources noted."
+ },
+ "AAlexandrina-075672": {
+  "t": "Al-Ta'rif bi-Ibn Khaldun wa Rihlatihi Gharban wa Sharqan",
+  "a": "Abd al-Rahman Ibn Khaldun (d. 808/1406)",
+  "v": 1,
+  "d": "Ibn Khaldun's own autobiography: his education in Tunis, his service with the rulers of the Maghrib, his meeting with Timur, and the writing of the Muqaddima."
+ },
+ "TareekhAlAlaam02": {
+  "t": "Tarikh al-'Alam (vol. 2)",
+  "a": "John A. Hammerton, translated into Arabic",
+  "v": 1,
+  "d": "The second volume of a popular world history in Arabic translation: the ancient civilisations, the classical world and the medieval centuries, written for general readers."
+ },
+ "hm2296": {
+  "t": "Tarikh al-Adab al-'Arabi",
+  "a": "Shawqi Dayf (d. 2005)",
+  "v": 1,
+  "d": "Shawqi Dayf's history of Arabic literature: the periods, the genres and the poets, with the judgments that made it the standard modern survey in Arabic."
+ },
+ "aljayshalmaghribi": {
+  "t": "Al-Jaysh al-Maghribi 'abra al-Tarikh",
+  "a": "Abd al-Haqq al-Marini (contemporary)~",
+  "v": 0,
+  "d": "A history of the Moroccan army through the centuries: its organisation, its recruitment and its role in the state, from the dynasties to the modern period."
+ },
+ "Tarikh_alkhulafa": {
+  "t": "Tarikh al-Khulafa'",
+  "a": "Jalal al-Din al-Suyuti (d. 911/1505)",
+  "v": 1,
+  "d": "A history of the caliphs from the death of the Prophet to al-Suyuti's own time: a notice for each ruler, the events of his reign, and the scholars who died in it."
+ },
+ "tarekh-alaslam-alse": {
+  "t": "Tarikh al-Islam al-Siyasi wa al-Dini wa al-Thaqafi wa al-Ijtima'i",
+  "a": "Hasan Ibrahim Hasan (d. 1968)",
+  "v": 1,
+  "d": "A history of Islam in four dimensions at once: the political narrative, the religious movements, the culture and the social structures, written as a university course."
+ },
+ "tarikh-siyassi-01": {
+  "t": "Al-Tarikh al-Siyasi li-l-Maghrib al-'Arabi al-Kabir",
+  "a": "Abd al-Karim al-Filali (d. 1990)~",
+  "v": 0,
+  "d": "A political history of the greater Maghrib in twelve volumes: the states of North Africa from the conquest to the modern period, with the sources for each."
+ },
+ "overalllibrary_gmail_20170228_2200": {
+  "t": "Al-Mufassal fi Tarikh al-'Arab qabl al-Islam",
+  "a": "Jawad Ali (d. 1987)",
+  "v": 1,
+  "d": "Jawad Ali's detailed history of the Arabs before Islam: the tribes, the religions, the trade routes and the kingdoms, gathered from the inscriptions and the Arabic sources."
+ },
+ "3imaraFonoun": {
+  "t": "Tarikh al-'Imara al-Islamiyya wa al-Funun al-Tatbiqiyya bi-l-Maghrib",
+  "a": "A historical survey~",
+  "v": 0,
+  "d": "A history of Islamic architecture and applied arts in Morocco: the mosques, madrasas and palaces, their decoration and the craftsmen who built them."
+ },
+ "Ibn_Ghannaam-Tareekh_Najd": {
+  "t": "Tarikh Najd",
+  "a": "Husayn ibn Ghannam (d. 1225/1810)",
+  "v": 1,
+  "d": "A chronicle of Najd by a contemporary of the first Saudi state: the events, the rulers and the campaigns, written from within the movement it describes."
+ },
+ "al-charq_al-adna_alqadim_201412": {
+  "t": "The Ancient Near East: Egypt and Iraq",
+  "a": "Abd al-Aziz Salih (d. 2012)~",
+  "v": 0,
+  "d": "A history of ancient Egypt and Mesopotamia: the states, the writing systems, the religion and the archaeology, written for Arabic-speaking students."
+ },
+ "shari3ati_201405": {
+  "t": "The Complete Works of Ali Shariati",
+  "a": "Ali Shariati (d. 1977)",
+  "v": 1,
+  "d": "The collected writings of the Iranian thinker: his lectures on religion, society and history, and his argument for a revolutionary reading of Islam."
+ },
+ "Tar-adb": {
+  "t": "Tarikh al-Adab al-Jughrafi al-'Arabi (vol. 1)",
+  "a": "Ignaty Krachkovsky, translated into Arabic",
+  "v": 1,
+  "d": "Krachkovsky's history of Arabic geographical literature: the travellers and geographers, their works and their methods, by the Russian orientalist who mapped the field."
+ },
+ "tarikh.-eljazayer.-3": {
+  "t": "Tarikh al-Jaza'ir al-'Amm (vol. 3)",
+  "a": "Abd al-Rahman al-Jilali~",
+  "v": 0,
+  "d": "The third volume of a general history of Algeria: the Ottoman period, the French conquest and the colonial era, written by an Algerian historian."
+ },
+ "AAlexandrina-011874": {
+  "t": "Kitab al-'Ibar (another copy)",
+  "a": "Abd al-Rahman Ibn Khaldun (d. 808/1406)",
+  "v": 1,
+  "d": "Another copy of Ibn Khaldun's world history, useful for comparing the printed editions of the chronicle that follows the Muqaddima."
+ },
+ "TarekhAlmghrbAlarbyAbd2ArPTIFF": {
+  "t": "Tarikh al-Maghrib al-'Arabi (vol. 2)",
+  "a": "A historical survey~",
+  "v": 0,
+  "d": "The second volume of a history of the Arab Maghrib: the dynasties, the cities and the tribal movements of the region across the medieval centuries."
+ },
+ "mmjtk": {
+  "t": "The Historical Books of Dr. Muhammad al-Jawadi",
+  "a": "Muhammad al-Jawadi (contemporary)~",
+  "v": 0,
+  "d": "A collection of historical studies by an Egyptian historian: the institutions, the biographies and the archives of modern Egypt, gathered in one set."
+ },
+ "26_20220829": {
+  "t": "Tarikh al-Umam wa al-Muluk (Tafsir al-Tabari, Hajr edition)",
+  "a": "Abu Ja'far al-Tabari (d. 310/923)",
+  "v": 1,
+  "d": "Al-Tabari's universal history: the prophets and ancient peoples, then the Islamic centuries year by year, with the chains of the reports he relies on."
+ },
+ "muhamad_afia_hotmail_20170317_1155": {
+  "t": "Sahih al-Adab al-Mufrad",
+  "a": "Al-Albani's authentication of al-Bukhari's collection",
+  "v": 1,
+  "d": "Al-Bukhari's collection of reports on manners and conduct, with al-Albani's judgment on the authenticity of each report printed beside the text."
+ },
+ "AAlexandrina-224220": {
+  "t": "Kitab al-Taj fi Akhlaq al-Muluk",
+  "a": "Attributed to al-Jahiz (d. 255/868)",
+  "v": 1,
+  "d": "A mirror for princes: the conduct expected of kings and their courtiers, the virtues of the ruler and the arts of the court, in the polished prose of the age."
+ },
+ "lis1882": {
+  "t": "Tarikh al-Adab al-'Arabi (collective)",
+  "a": "A collective history by specialists",
+  "v": 1,
+  "d": "A history of Arabic literature by a group of scholars: the periods, the genres and the major authors, with samples and bibliography for each chapter."
+ },
+ "BBib-Alex-13929": {
+  "t": "Kitab al-Bursan wa al-'Urjan wa al-'Umyan wa al-Hulan",
+  "a": "al-Jahiz (d. 255/868)",
+  "v": 1,
+  "d": "Al-Jahiz on the disabled and the distinctive: the lame, the blind, the squinting and the leprous, their sayings and their place in society, in his characteristic digressive manner."
+ },
+ "Diwan_Ibn_Khafaja": {
+  "t": "Diwan Ibn Khafaja",
+  "a": "Ibn Khafaja al-Andalusi (d. 533/1139)",
+  "v": 1,
+  "d": "The collected poems of the Andalusian poet: his descriptions of gardens and rivers, his love poetry and his elegies, in a critical edition."
+ },
+ "aletejahat_alwatanya": {
+  "t": "National Trends in Contemporary Literature",
+  "a": "Muhammad Mustafa~",
+  "v": 0,
+  "d": "A study of nationalism in modern Arabic literature: how writers took up the national question, and the forms the theme took in poetry and the novel."
+ },
+ "fi_al-adab_al-mesri_201506": {
+  "t": "Fi al-Adab al-Misri",
+  "a": "Husayn Nassar (d. 2014)~",
+  "v": 0,
+  "d": "Studies in Egyptian literature: the genres, the institutions and the writers of the modern period, by a leading historian of Arabic print culture."
+ },
+ "al-hayat_al-adabia_fi_al-asr_al-abbasi": {
+  "t": "Al-Hayat al-Adabiyya fi al-'Asr al-'Abbasi",
+  "a": "Muhammad Abd al-Mun'im Khafaji~",
+  "v": 0,
+  "d": "A study of literary life under the Abbasids: the courts, the patrons, the genres and the reading public that shaped the poetry and prose of the age."
+ },
+ "aj-bayati": {
+  "t": "Dirasat fi al-Adab al-Jahili",
+  "a": "Adil Jasim al-Bayati~",
+  "v": 0,
+  "d": "Studies in pre-Islamic literature: the ode, its conventions and its imagery, and what the poems show of the life of the tribes."
+ },
+ "AAlexandrina-224219": {
+  "t": "Three Treatises: Manaqib al-Turk, Fakhr al-Sudan 'ala al-Bidan, and others",
+  "a": "al-Jahiz (d. 255/868)",
+  "v": 1,
+  "d": "Three essays on peoples and their supposed virtues: al-Jahiz plays with the claims of the Turks, the Sudanese and the Arabs, in the genre of boast and reply."
+ },
+ "dodylonging_gmail_20161205_2143": {
+  "t": "World Literature: The Nobel Prize Works",
+  "a": "A collection of translated novels",
+  "v": 1,
+  "d": "A set of novels by Nobel laureates in Arabic translation, gathered as an introduction to twentieth-century world fiction."
+ },
+ "20210407_20210407_2039": {
+  "t": "Akhlaq al-Wazirayn",
+  "a": "Abu Hayyan al-Tawhidi (d. 414/1023)",
+  "v": 1,
+  "d": "Al-Tawhidi's portrait of two Abbasid viziers: their manners, their patronage and their failings, drawn from his own service in their circle."
+ },
+ "a1593n": {
+  "t": "Fi al-Adab al-Muqaran",
+  "a": "Muhammad Abd al-Salam Kafafi~",
+  "v": 0,
+  "d": "Studies in comparative literature: the methods of comparing literatures, and the Arabic reception of European forms and themes."
+ },
+ "adab-flsf": {
+  "t": "Fi al-Adab al-Falsafi",
+  "a": "Muhammad Shafiq Shaya~",
+  "v": 0,
+  "d": "On the literature of philosophy: how philosophical ideas are carried in prose and narrative, with readings from the Arabic and European traditions."
+ },
+ "n26176_barid_1947": {
+  "t": "The Theory of Poetry in Modern Arabic Literature",
+  "a": "A critical study~",
+  "v": 0,
+  "d": "A study of how the theory of poetry changed in the modern period: the romantics, the free verse movement, and the critics who argued for each."
+ },
+ "AAskZad-1134532": {
+  "t": "Sirr Sina'at al-I'rab (vol. 2)",
+  "a": "Ibn Jinni (d. 392/1002)",
+  "v": 1,
+  "d": "The second volume of Ibn Jinni's study of Arabic morphology and phonology: the structure of the word, the changes it undergoes, and the reasons behind them."
+ },
+ "AAskZad-1134530": {
+  "t": "Sirr Sina'at al-I'rab (vol. 1)",
+  "a": "Ibn Jinni (d. 392/1002)",
+  "v": 1,
+  "d": "The first volume of Ibn Jinni's morphological study: the patterns of the Arabic word, the letters and their behaviour, and the causes the grammarians assign."
+ },
+ "qoph7": {
+  "t": "Sharh Alfiyyat Ibn Malik (al-Uyuni)",
+  "a": "Sulayman al-Uyuni (contemporary)~",
+  "v": 0,
+  "d": "A modern commentary on Ibn Malik's thousand-line grammar: each line parsed and explained, with the evidence and the pedagogical notes for the student."
+ },
+ "allawi99_yahoo_201601": {
+  "t": "Al-Fawa'id al-Diya'iyya (Mulla Jami's Grammar Commentary)",
+  "a": "Abd al-Rahman al-Jami (d. 898/1492)",
+  "v": 1,
+  "d": "Mulla Jami's commentary on al-Kafiya: the rules of Arabic syntax explained in a compact, much-glossed text used in the madrasas for centuries."
+ },
+ "mylahuszai_gmail": {
+  "t": "Sharh al-Kafiya (Ibn Malik)",
+  "a": "Ibn Malik (d. 672/1274)",
+  "v": 1,
+  "d": "Ibn Malik's own commentary on his al-Kafiya: the syntax of Arabic set out with the arguments for each rule, by the grammarian whose Alfiyya became the standard primer."
+ },
+ "AAlexandrina-158450": {
+  "t": "Sharh al-Tashil: Tashil al-Fawa'id wa Takmil al-Maqasid",
+  "a": "Ibn Malik (d. 672/1274)",
+  "v": 1,
+  "d": "The longer of Ibn Malik's two grammars: the rules with their causes, the readings and the poetry used as evidence, and the disagreements of the schools set out."
+ },
+ "pdfarabic_93_201408": {
+  "t": "Kitab Sibawayh: The Escorial Manuscript",
+  "a": "Sibawayh (d. 180/796)",
+  "v": 1,
+  "d": "A facsimile of a manuscript of Sibawayh's Kitab copied in 629 AH, held at the Escorial: the oldest grammar of Arabic as a scribe of the seventh century wrote it."
+ },
+ "fresh_soul2030_yahoo_20170703": {
+  "t": "Kayfa Nata'allam al-I'rab",
+  "a": "A teaching aid~",
+  "v": 0,
+  "d": "A practical guide to parsing Arabic sentences: the method worked step by step, with graded examples and exercises."
+ },
+ "MuharramMullaJami": {
+  "t": "Muharram Afandi: Commentary on Mulla Jami's al-Fawa'id al-Diya'iyya",
+  "a": "Muharram Afandi~",
+  "v": 0,
+  "d": "A further gloss on Mulla Jami's grammar commentary: the difficult passages explained and the disputes of the commentators recorded."
+ },
+ "BBib-Alex-03537": {
+  "t": "Kitab Sibawayh (vol. 1)",
+  "a": "Sibawayh (d. 180/796)",
+  "v": 1,
+  "d": "The first volume of the founding grammar of Arabic: syntax and morphology built on the speech of the Arabs, with the chains of the verses and sayings cited."
+ },
+ "BBib-Alex-03538": {
+  "t": "Kitab Sibawayh (vol. 2)",
+  "a": "Sibawayh (d. 180/796)",
+  "v": 1,
+  "d": "The second volume of Sibawayh's Kitab: the chapters on morphology and the sounds of Arabic, with the usage of the tribes as evidence."
+ },
+ "AAskZad-1127124": {
+  "t": "Al-Muqtadab min Kalam al-'Arab",
+  "a": "Al-Mubarrad (d. 285/898)",
+  "v": 1,
+  "d": "The major grammar of al-Mubarrad, Sibawayh's successor in Basra: the rules set out with the poetry and the usage that support them."
+ },
+ "Shada3rf": {
+  "t": "Shadha al-'Arf fi Fann al-Sarf",
+  "a": "Ahmad al-Hamlawi (d. 1300/1883)~",
+  "v": 0,
+  "d": "A concise manual of Arabic morphology: the patterns of the verb and the noun, the changes of form, and the rules of derivation, in a text used in the Azhar."
+ },
+ "20210701_20210701_2232": {
+  "t": "Sharh 'Uyun Kitab Sibawayh",
+  "a": "A commentary on Sibawayh's Kitab",
+  "v": 1,
+  "d": "A commentary on the difficult passages of Sibawayh: the obscure terms explained and the arguments of the text unpacked for the student."
+ },
+ "20190625_20190625_2343": {
+  "t": "Language, Mind and Science in Contemporary Philosophy",
+  "a": "Salah Isma'il (contemporary)~",
+  "v": 0,
+  "d": "Studies in contemporary philosophy of language and mind: meaning and reference, the cognitive turn, and what the sciences of the mind do to the older philosophical questions."
+ },
+ "Baheeet.blogspot.com_20160126": {
+  "t": "Fu'ad Zakariyya: The History of Materialism in England",
+  "a": "Fu'ad Zakariyya (d. 1991)",
+  "v": 1,
+  "d": "A study of the materialist tradition in English thought: its philosophers, its politics and the objections raised against it, by the Egyptian philosopher Fu'ad Zakariyya."
+ },
+ "00101_201710": {
+  "t": "Al-Isharat wa al-Tanbihat (vol. 1)",
+  "a": "Ibn Sina (Avicenna, d. 428/1037)",
+  "v": 1,
+  "d": "Ibn Sina's last philosophical summa: the pointers and reminders through logic, physics and metaphysics, in the compressed form that later commentators spent centuries unpacking."
+ },
+ "Baheeet.blogspot.com_20160128": {
+  "t": "Ali Zay'ur: Theories in the Philosophy of Being, Mind and Creation",
+  "a": "Ali Zay'ur~",
+  "v": 0,
+  "d": "A survey of the theories of being, mind and creation: the classical positions and their modern reformulations, with the author's own assessment."
+ },
+ "rona_766": {
+  "t": "The Story of Greek Philosophy",
+  "a": "Ahmad Amin (d. 1954)",
+  "v": 1,
+  "d": "Ahmad Amin's account of Greek philosophy for the Arabic reader: the pre-Socratics, Plato and Aristotle, and the schools that followed, written in clear prose."
+ },
+ "ali95_20161004_1241": {
+  "t": "Al-Shifa': Metaphysics",
+  "a": "Ibn Sina (Avicenna, d. 428/1037)",
+  "v": 1,
+  "d": "The metaphysics of al-Shifa': being and its causes, the necessary and the possible, and the account of God and the cosmos that shaped Latin scholasticism."
+ },
+ "AAlexandrina-053804": {
+  "t": "Al-Isharat wa al-Tanbihat (another edition)",
+  "a": "Ibn Sina (Avicenna, d. 428/1037)",
+  "v": 1,
+  "d": "Another edition of Ibn Sina's summa of pointers: logic, physics and metaphysics in the aphoristic form his students commented on."
+ },
+ "nakdakltawili": {
+  "t": "Critique of Interpretive Reason",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A critique of hermeneutics as a method: the claims of interpretive reason, its limits, and the alternative the author proposes for reading texts."
+ },
+ "tarikh_al-falsafa_fi_amrika": {
+  "t": "The History of Philosophy in America over 200 Years",
+  "a": "Peter Kivy, translated into Arabic~",
+  "v": 0,
+  "d": "A history of American philosophy: pragmatism, naturalism and the analytic turn, told through its major figures and their arguments."
+ },
+ "samiafathy34_yahoo_20161129_0504": {
+  "t": "Kayfa Nafham al-Tarikh",
+  "a": "A methodological study~",
+  "v": 0,
+  "d": "An introduction to applying the historical method: how evidence is weighed, how narratives are built, and the errors that historians most often make."
+ },
+ "Baheeet.blogspot.com_20160128_1824": {
+  "t": "Robert Alexy: The Philosophy of Law",
+  "a": "Robert Alexy, in Arabic translation",
+  "v": 1,
+  "d": "An introduction to Alexy's legal philosophy: the concept of law, its validity, and his argument that law necessarily makes a claim to correctness."
+ },
+ "ketabfm_yahoo_20170305": {
+  "t": "Critique of Pure Reason",
+  "a": "Immanuel Kant, translated by Musa Wahba",
+  "v": 1,
+  "d": "Kant's first Critique in Arabic: the limits of reason, the forms of intuition and the categories, and the distinction between phenomena and things in themselves."
+ },
+ "AAlexandrina-192948": {
+  "t": "Nine Treatises on Philosophy and Natural Science",
+  "a": "Ibn Sina (Avicenna, d. 428/1037)",
+  "v": 1,
+  "d": "A collection of Ibn Sina's shorter treatises: on the soul, on coming-to-be, on the intellect and on the natural sciences, in the epistolary form of the philosophical correspondence."
+ },
+ "khatab_202005": {
+  "t": "Dictionary of Anthropology, Philosophy and Linguistics",
+  "a": "A reference work",
+  "v": 1,
+  "d": "A dictionary of the terms of anthropology, philosophy and linguistics: definitions, the schools behind each usage, and the Arabic equivalents."
+ },
+ "1Tercha.amm2018": {
+  "t": "Min al-Falsafa al-Yunaniyya ila al-Falsafa al-Islamiyya",
+  "a": "Muhammad al-Tarisha~",
+  "v": 0,
+  "d": "A study of the passage of philosophy from the Greek world into Arabic: what was translated, what was transformed, and how the Islamic philosophers made the tradition their own."
+ },
+ "benaissa_201603": {
+  "t": "Tarikh al-Falsafa al-Haditha",
+  "a": "William Kelley Wright, translated into Arabic",
+  "v": 1,
+  "d": "A history of modern philosophy: from Descartes and the rationalists through empiricism and Kant to the nineteenth-century systems."
+ },
+ "AAlexandrina-156987": {
+  "t": "Al-Farabi's Commentary on Aristotle's De Interpretatione",
+  "a": "Abu Nasr al-Farabi (d. 339/950)",
+  "v": 1,
+  "d": "Al-Farabi's commentary on Aristotle's On Interpretation: the theory of statements, contradiction and modality, with the Arabic logical tradition's own elaborations."
+ },
+ "AAlexandrina-132309": {
+  "t": "Ihsa' al-'Ulum",
+  "a": "Abu Nasr al-Farabi (d. 339/950)",
+  "v": 1,
+  "d": "Al-Farabi's catalogue of the sciences: each discipline defined, its parts listed and its place in the order of learning fixed, a map of knowledge in the tenth century."
+ },
+ "mehmetdll97_gmail": {
+  "t": "Falsafatuna",
+  "a": "Muhammad Baqir al-Sadr (d. 1980)",
+  "v": 1,
+  "d": "A critique of the philosophical schools from a religious standpoint: the author argues for a realist epistemology against Marxism and the Western empiricists."
+ },
+ "Tercha.amm2018_20180407_2124": {
+  "t": "Key Thinkers: From Critical Theory to Postmodernism",
+  "a": "Collected studies~",
+  "v": 0,
+  "d": "A guide to the thinkers of critical theory and after: the Frankfurt School, structuralism and postmodernism, with an entry for each figure and his central ideas."
+ },
+ "20210401_20210401_1424": {
+  "t": "A Critical Study of al-Qadi Athar al-Mubarakfuri and His Works",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of the Indian hadith scholar Athar al-Mubarakfuri: his life, his method in the commentary on al-Tirmidhi, and the judgments he is known for."
+ },
+ "lionsunna_SAYYEDUNA_MUHAMMAD": {
+  "t": "Sayyiduna Muhammad Rasul Allah",
+  "a": "Abdullah Siraj al-Din (d. 2002)~",
+  "v": 0,
+  "d": "A devotional life of the Prophet by a Syrian scholar: the events told with the reverence of the Sufi tradition, and the lessons drawn for the reader."
+ },
+ "20210404_20210404_1454": {
+  "t": "Inarat al-Duji fi Maghazi Khayr al-Wara",
+  "a": "Hasan ibn Muhammad al-Mishshat~",
+  "v": 0,
+  "d": "A study of the Prophet's campaigns: the battles in order, their causes and outcomes, gathered from the biographical sources."
+ },
+ "maasbatheeb_gmail_20171115": {
+  "t": "'Iqd al-Yawaqit (vol. 1)",
+  "a": "A biographical collection~",
+  "v": 0,
+  "d": "The first volume of a biographical collection: notices of scholars and notables, with their lives and their writings."
+ },
+ "20200426_20200426_2239": {
+  "t": "Al-Marji' fi Tarikh 'Ilm al-Kalam",
+  "a": "A reference survey~",
+  "v": 0,
+  "d": "A reference history of Islamic theology: the schools, their founders, their doctrines and their literature, arranged for consultation."
+ },
+ "Mokhtar_Manaqeb": {
+  "t": "Al-Mukhtar min Manaqib al-Akhyar",
+  "a": "A biographical selection~",
+  "v": 0,
+  "d": "A selection of the lives of the righteous: short notices of scholars and ascetics, chosen for their example rather than their fame."
+ },
+ "20250223_20250223_1235": {
+  "t": "The Views of Will Durant",
+  "a": "A study of Will Durant~",
+  "v": 0,
+  "d": "An account of Durant's philosophy of history: his idea of civilisation, his treatment of religion and his method in the Story of Civilization."
+ },
+ "3onwan-azzaman": {
+  "t": "'Unwan al-Zaman bi-Tarajim al-Shuyukh wa al-Aqran",
+  "a": "Al-Biqa'i (d. 885/1480)",
+  "v": 1,
+  "d": "Al-Biqa'i's biographical dictionary: the scholars of his age and the generations before him, with his own judgments on their lives and works."
+ },
+ "2321525": {
+  "t": "Nuzhat al-Alibba' fi Tabaqat al-Udaba'",
+  "a": "Ibn al-Anbari (d. 577/1181)",
+  "v": 1,
+  "d": "A biographical history of the grammarians and men of letters: their generations, their teachers and their works, one of the basic sources for the history of Arabic grammar."
+ },
+ "Abi_Shawqi": {
+  "t": "Abu Shawqi: A Biography",
+  "a": "Husayn Ahmad Shawqi~",
+  "v": 0,
+  "d": "A biography of the Egyptian scholar Abu Shawqi: his education, his posts and his writings, told by a member of his family."
+ },
+ "Tazkerat_Nabeh": {
+  "t": "Tadhkirat al-Nabih fi Ayyam al-Mansur wa Banihi",
+  "a": "Ibn Habib al-Halabi (d. 779/1377)~",
+  "v": 0,
+  "d": "A chronicle of the reign of the Mamluk sultan al-Mansur Qalawun and his sons, written by a contemporary official with access to the court."
+ },
+ "kawakebdoria": {
+  "t": "Al-Kawakib al-Durriyya fi Tarajim al-Sada al-Sufiyya",
+  "a": "Abd al-Ra'uf al-Munawi (d. 1031/1621)",
+  "v": 1,
+  "d": "A biographical dictionary of the Sufi masters: the generations of the path, their sayings and their stations, arranged by century."
+ },
+ "20191224_20191224_0504": {
+  "t": "Lawami' al-Anwar fi Jawami' al-'Ulum wa al-Athar wa Tarajim A'yan al-Qarn al-Hadi 'Ashar",
+  "a": "Al-Sakhawi (d. 902/1497)",
+  "v": 1,
+  "d": "Al-Sakhawi's biographical dictionary of the eleventh Islamic century's notables: the scholars of Cairo and the Hijaz, with their works and their teachers."
+ },
+ "20221225_20221225_1537": {
+  "t": "Al-Rihla al-'Aliyya ila Mintaqat Tuwwat",
+  "a": "A local biographical study~",
+  "v": 0,
+  "d": "A journey through the Tuwwat region of the Algerian Sahara in search of its scholars and monuments, with a notice for each figure found."
+ },
+ "hanafi_04_201603": {
+  "t": "Sharh Kitab al-Siyar al-Kabir",
+  "a": "Muhammad al-Shaybani, with the commentary tradition",
+  "v": 1,
+  "d": "The Hanafi law of war and international relations, with its commentary: the treatment of treaties, prisoners and non-combatants in the early legal tradition."
+ },
+ "AAlexandrina-028649": {
+  "t": "Al-Ansab (another copy)",
+  "a": "Abu Sa'd al-Sam'ani (d. 562/1166)",
+  "v": 1,
+  "d": "Another copy of al-Sam'ani's dictionary of nisbas, useful for comparing the printed editions of the text."
+ },
+ "Books4arab.com_20170531": {
+  "t": "The Army and Power in the Arab Countries",
+  "a": "Fu'ad Ishaq Khuri (d. 2003)~",
+  "v": 0,
+  "d": "A study of civil-military relations in the Arab world: how armies entered politics, the coups and the regimes they produced, and the cost to civilian rule."
+ },
+ "16_20240404": {
+  "t": "Prisoners of Geography",
+  "a": "Tim Marshall, translated into Arabic",
+  "v": 1,
+  "d": "A journalist's account of how geography shapes politics: the mountains, rivers and seas that decide borders, trade and conflict, region by region."
+ },
+ "WEIAYAT": {
+  "t": "Al-Wilaya 'ala al-Buldan fi 'Asr al-Khulafa' al-Rashidin",
+  "a": "Abu Abd al-Rahman al-Kurdi~",
+  "v": 0,
+  "d": "A study of provincial administration under the first caliphs: how governors were appointed, what powers they held, and how the provinces were taxed and governed."
+ },
+ "20230710_20230710_1647": {
+  "t": "Travels in Northern Sudan and Kordofan",
+  "a": "Eduard Ruppell, translated into Arabic",
+  "v": 1,
+  "d": "The German naturalist's account of his journeys through the Sudan in the 1820s: the country, its peoples and its natural history, recorded at first hand."
+ },
+ "1-3_20220109_202201": {
+  "t": "The Arabness of Scholars Attributed to Other Lands",
+  "a": "Naji Ma'ruf (d. 1977)~",
+  "v": 0,
+  "d": "A study of scholars whose names carry a foreign origin but whose work belongs to Arabic letters: the families, the cities and the transmission of learning between them."
+ },
+ "1864-1280": {
+  "t": "Northern Najd: A Journey from Jerusalem to Unayza",
+  "a": "Carlo Claudio Guarmani, translated into Arabic",
+  "v": 1,
+  "d": "An Italian traveller's account of northern Arabia in the 1860s: the routes, the tribes and the towns, with notes on the horses and the trade of the region."
+ },
+ "201604_20160403": {
+  "t": "Rihlat al-Tijani",
+  "a": "A Tunisian travel account",
+  "v": 1,
+  "d": "The journey of a Tunisian scholar to the East: the pilgrimage, the cities he passed through, and the scholars he met along the way."
+ },
+ "alidawdi77_gmail_20161118": {
+  "t": "Fayd al-'Abab (Rihla)",
+  "a": "Ibn al-Hajj al-Numayri (d. 8th c. AH)~",
+  "v": 0,
+  "d": "A travel account by an Andalusian scholar: the road east, the teachers he studied with, and the places he described on the way."
+ },
+ "al-joghrafia_al-siasia_al-moasera": {
+  "t": "Contemporary Political Geography",
+  "a": "A university text~",
+  "v": 0,
+  "d": "A textbook of political geography: borders, resources, population and the geography of conflict, with cases from the modern world."
+ },
+ "Rihlat.Bani.Hilal": {
+  "t": "The Migration of the Banu Hilal to the West",
+  "a": "A historical study~",
+  "v": 0,
+  "d": "A study of the migration of the Banu Hilal into North Africa: its causes, its course and its consequences for the Maghrib, with the sources weighed."
+ },
+ "Librosbooks86_gmail_IB_1": {
+  "t": "Nisbat al-Akhbar wa Tadhkirat al-Akhyar (Hijazi Journey)",
+  "a": "Al-Hajj~",
+  "v": 0,
+  "d": "A pilgrim's account of the Hijaz: the rites, the holy places and the people of Mecca and Medina, written as a memoir of the journey."
+ },
+ "20201130_20201130_1431": {
+  "t": "The Writings of Travellers as a Historical Source",
+  "a": "Shawkat Taha Shahin~",
+  "v": 0,
+  "d": "A methodological study of travel literature: how historians use the accounts of travellers, what such sources can and cannot show, and how to read them critically."
+ },
+ "2016_20230508": {
+  "t": "Agricultural Development in the Wadi Bani Walid, Libya",
+  "a": "Al-Suwaydiq~",
+  "v": 0,
+  "d": "A geographical study of agriculture in a Libyan valley: the water, the crops, the land tenure and the changes brought by modern development."
+ },
+ "AAlexandrina-129164": {
+  "t": "Cairo",
+  "a": "Jamal Hamdan (d. 1993)",
+  "v": 1,
+  "d": "A study of Cairo by the Egyptian geographer Jamal Hamdan: the growth of the city, its quarters and its people, read through its geography."
+ },
+ "1_20210604_20210604_1030": {
+  "t": "Western Accounts of Travels in the Arabian Peninsula (vol. 1)",
+  "a": "Shawkat Taha Shahin~",
+  "v": 0,
+  "d": "A collection of Western travellers' accounts of Arabia, translated and introduced: the explorers, their routes and what they recorded of the peninsula."
+ },
+ "Rihla-Ila-Timgad": {
+  "t": "A Journey to Timgad",
+  "a": "A travel essay~",
+  "v": 0,
+  "d": "An account of a visit to the Roman city of Timgad in Algeria: the ruins, their history, and the impressions of the traveller."
+ },
+ "lamushe_gmail_201609": {
+  "t": "Rihlat al-Hashashi",
+  "a": "Ali Mustafa al-Misrati (d. 2007)~",
+  "v": 0,
+  "d": "A Libyan travel account: the journey, the places seen and the people met, written in the plain style of the mid-twentieth century."
+ },
+ "somamat_naj2_hotmail_20160421": {
+  "t": "Accounting for Manufacturing Activity",
+  "a": "Author not stated in the source copy",
+  "v": 1,
+  "d": "A text on cost and manufacturing accounting: the flow of materials and labour through production, the valuation of work in progress, and the reports managers use."
+ },
+ "20210219_20210219_1613": {
+  "t": "The Algerian Economy: Two Attempts at Development",
+  "a": "A study~",
+  "v": 0,
+  "d": "An analysis of Algeria's development policy: the industrialisation drives, the oil rents, and why the results fell short of the plans."
+ },
+ "20211121_20211121_0513": {
+  "t": "Judicial Control over Administrative Acts in Saudi Arabia",
+  "a": "A legal study~",
+  "v": 0,
+  "d": "A study of judicial review of administrative decisions in Saudi law: the grounds for annulment, the competent courts, and the procedure."
+ },
+ "20200409_20200409_1547": {
+  "t": "Awliya' al-Jumhuriyya",
+  "a": "A political study~",
+  "v": 0,
+  "d": "A study of the power centres behind the Egyptian republic: the men, the institutions and the networks that shaped its decisions."
+ },
+ "20220606_20220606_1707": {
+  "t": "Electronic Marketing in the Twenty-First Century",
+  "a": "Ali al-Zu'bi and Ahmad~",
+  "v": 0,
+  "d": "A text on digital marketing: the channels, the analytics and the campaigns, with cases from Arab and international firms."
+ },
+ "20210321_20210321_0527": {
+  "t": "The Global Minotaur: America, Europe and the Future of the World Economy",
+  "a": "Yanis Varoufakis, translated into Arabic",
+  "v": 1,
+  "d": "Varoufakis's account of the world economy after 1971: how American deficits absorbed global surpluses, and what the arrangement cost everyone else."
+ },
+ "20190924_20190924_1523": {
+  "t": "Political Economy in Syria under Assad's Rule",
+  "a": "A study~",
+  "v": 0,
+  "d": "A study of the Syrian economy under the Assad governments: the public sector, the liberalisation of the 2000s, and the interests behind each turn."
+ },
+ "20220805_20220805_1125": {
+  "t": "The History of Agrarian Reform in China",
+  "a": "A study~",
+  "v": 0,
+  "d": "A history of land reform in China: from redistribution to collectivisation and back to household farming, with the results for output and rural incomes."
+ },
+ "20210219_20210219_0631": {
+  "t": "Engineering Economy",
+  "a": "William G. Sullivan et al., translated into Arabic",
+  "v": 1,
+  "d": "A text on engineering economy: the time value of money, the comparison of alternatives, and the evaluation of capital projects."
+ },
+ "20220512_20220512_1359": {
+  "t": "How to Make the Sky Rain Customers",
+  "a": "Ford Harding, translated into Arabic",
+  "v": 1,
+  "d": "A practical book on selling professional services: how to find clients, build a reputation and turn contacts into work."
+ },
+ "kitaaaab": {
+  "t": "Political Economy",
+  "a": "Author not stated in the source copy",
+  "v": 1,
+  "d": "An introduction to political economy: production, distribution and exchange, and the classical and modern theories that explain them."
+ },
+ "mabadea_wa_momarasat_almohasaba_Gaap": {
+  "t": "Principles and Practice of Advanced Accounting (GAAP)",
+  "a": "Salah al-Din~",
+  "v": 0,
+  "d": "An advanced accounting text: consolidation, leases, provisions and the standards of GAAP, with worked examples."
+ },
+ "20220719_20220719_2257": {
+  "t": "Social Marketing and Social Care under Digital Transformation",
+  "a": "A study~",
+  "v": 0,
+  "d": "A study of social marketing applied to welfare services: how campaigns are designed and evaluated, and what digital channels change."
+ },
+ "20220520_20220520_1622": {
+  "t": "Foreign Direct Investment and Development",
+  "a": "A study~",
+  "v": 0,
+  "d": "An examination of foreign direct investment in developing economies: what attracts it, what it contributes, and the conditions under which it does harm."
+ },
+ "20220521_20220521_1850": {
+  "t": "Organization Theory: A Design Approach",
+  "a": "Ni'ma al-Khafaji and Tahir al-Ghazali~",
+  "v": 0,
+  "d": "A text on organisation theory: structure, coordination and control, and the design choices managers make as firms grow."
+ },
+ "benaissa_20180620": {
+  "t": "Accounting Theory (al-Shirazi)",
+  "a": "Abbas al-Shirazi~",
+  "v": 0,
+  "d": "A treatment of accounting theory: the assumptions behind financial reporting, measurement, and the debates between the competing frameworks."
+ },
+ "egy_rap34_yahoo_20170729_1044": {
+  "t": "Intermediate Accounting",
+  "a": "Author not stated in the source copy",
+  "v": 1,
+  "d": "An intermediate accounting text: revenue recognition, asset measurement and the preparation of statements, with exercises."
+ },
+ "somamat_naj2_hotmail_20160130": {
+  "t": "International Accounting and Its Standards",
+  "a": "Author not stated in the source copy",
+  "v": 1,
+  "d": "A text on international accounting: the convergence of standards, consolidation across borders, and the translation of foreign currency statements."
+ },
+ "almktabah_iqtisad_201612": {
+  "t": "Ibn Hazm's Economic Thought (doctoral study)",
+  "a": "Abu Dawud al-Zahiri~",
+  "v": 0,
+  "d": "A doctoral study of Ibn Hazm's economic ideas: his treatment of exchange, money and contracts, read from his legal works."
+ },
+ "20220621_20220621_1551": {
+  "t": "Industrial Economics",
+  "a": "Midhat al-Qurayshi~",
+  "v": 0,
+  "d": "A text on industrial economics: market structure, economies of scale, and the policies governments use to shape industry."
+ },
+ "20230123_20230123_1045": {
+  "t": "Government Accounting",
+  "a": "Ibrahim Abd al-Quddus Mufaddal~",
+  "v": 0,
+  "d": "A text on government accounting: the budget cycle, fund accounting and the reporting used in the public sector."
+ },
+ "ARA2000ENFRAR": {
+  "t": "Unified Dictionary of Economics Terms",
+  "a": "Bureau of Coordination of Arabization",
+  "v": 1,
+  "d": "The standardised Arabic vocabulary of economics: the terms agreed by the Arab League's terminology bureau, with the equivalents in English and French."
+ },
+ "alidawdi77_gmail_20160506_2111": {
+  "t": "Methods of Teaching Science at the Primary Level",
+  "a": "Zayd al-~",
+  "v": 0,
+  "d": "A guide to teaching science in primary school: the lesson, the experiment, and the assessment, with examples from the classroom."
+ },
+ "1-2_20200721": {
+  "t": "Psychological Warfare: The Battle of the Word",
+  "a": "Salah Nasr (d. 2011)",
+  "v": 1,
+  "d": "A study of psychological warfare by the former head of Egyptian intelligence: the techniques of propaganda and rumour, and how states use them."
+ },
+ "Baheeet.blogspot.com_20160117": {
+  "t": "Roberta Klatzky: Human Memory",
+  "a": "Roberta Klatzky, in Arabic translation",
+  "v": 1,
+  "d": "An introduction to human memory: its structures and processes, how information is encoded and retrieved, and what the experiments show."
+ },
+ "almotawwal": {
+  "t": "Al-Mutawwal: Commentary on Talkhis al-Miftah",
+  "a": "Sa'd al-Din al-Taftazani (d. 792/1390)",
+  "v": 1,
+  "d": "The long commentary on al-Qazwini's summary of rhetoric: the figures of speech, the theory of eloquence, and the examples that made it a standard text."
+ },
+ "Baheeet.blogspot.com_20160107_1854": {
+  "t": "Hamid Abd al-Salam Zahran: Mental Health and Psychotherapy",
+  "a": "Hamid Abd al-Salam Zahran~",
+  "v": 0,
+  "d": "A text on mental health and therapy: the disorders, their causes and the methods of treatment, written for Arab students of psychology."
+ },
+ "20200828_20200828_2323": {
+  "t": "Al-Shihabi's Dictionary of Agricultural Terms",
+  "a": "Mustafa al-Shihabi (d. 1968)",
+  "v": 1,
+  "d": "A dictionary of agricultural terminology in Arabic: the plants, the soils, the tools and the practices, with the equivalents in other languages."
+ },
+ "AlIqterahProfKahtan": {
+  "t": "Al-Iqtirah fi Bayan al-Istilah",
+  "a": "Al-Zarkashi (d. 794/1392)",
+  "v": 1,
+  "d": "A treatise on the terminology of the religious sciences: how the technical terms arose, how they are defined, and the errors of usage the author corrects."
+ },
+ "maktbah.net_20201101": {
+  "t": "Al-Rahma fi al-Tibb wa al-Hikma",
+  "a": "Jalal al-Din al-Suyuti (d. 911/1505)",
+  "v": 1,
+  "d": "Al-Suyuti's medical compilation: the remedies and regimens attributed to the Prophet and the early scholars, arranged by ailment with his comments."
+ },
+ "nagharyat_al-chakhsya": {
+  "t": "Theories of Personality",
+  "a": "Muhammad al-Sayyid Abd al-Rahman~",
+  "v": 0,
+  "d": "A survey of personality theories: the psychoanalytic, behavioural and humanistic schools, with the methods each uses to study a person."
+ },
+ "20210628_20210628_2043": {
+  "t": "Forensic Science: The Techniques of Collecting Evidence",
+  "a": "A study~",
+  "v": 0,
+  "d": "A text on forensic evidence: the collection and preservation of traces, the laboratory techniques, and the chain of custody that makes them admissible."
+ },
+ "ilm_al-nafs_al-maarefi_madakhel_wa_namadhej_wa_nadhareyyat": {
+  "t": "Cognitive Psychology, Part 2: Approaches, Models and Theories",
+  "a": "A collective text~",
+  "v": 0,
+  "d": "The second part of a survey of cognitive psychology: the models of attention, memory and problem solving, and the theories built on them."
+ },
+ "sedratalmontha_gmail_1_20190315": {
+  "t": "Teaching Science to Children",
+  "a": "Jane Potter, translated into Arabic~",
+  "v": 0,
+  "d": "A practical guide to science for young children: simple experiments, observation and explanation, with material that needs no laboratory."
+ },
+ "ilm_al-nafs_al-maarefi_derassat_wa_bohoth": {
+  "t": "Cognitive Psychology, Part 1: Studies and Research",
+  "a": "A collective text~",
+  "v": 0,
+  "d": "The first part of a survey of cognitive psychology: the experimental studies of perception, memory and language, with the methods used."
+ },
+ "takieef_al-ikhtebarat_al-tarbawya_wa_al-nafsia": {
+  "t": "Adapting Educational and Psychological Tests for Digital Assessment",
+  "a": "A study~",
+  "v": 0,
+  "d": "A study of how paper tests are adapted for computer delivery: the equivalence of forms, the technical requirements and the validity questions raised."
+ },
+ "wbook9131_gmail_20171110_0633": {
+  "t": "Foundations of Physiological Psychology",
+  "a": "Author not stated in the source copy",
+  "v": 1,
+  "d": "An introduction to physiological psychology: the nervous system, the senses and the biology of behaviour, with the experiments behind each finding."
+ },
+ "AAlexandrina-148379": {
+  "t": "Risala fi Istikhraj al-Awtar fi al-Da'ira",
+  "a": "Abu Rayhan al-Biruni (d. 440/1048)",
+  "v": 1,
+  "d": "Al-Biruni's short treatise on constructing chords in a circle: the geometry behind the calculation, worked out step by step."
+ },
+ "4-5791821874635736999jhnu467u5e": {
+  "t": "Ibn Taymiyya's Theory of Knowledge and Being",
+  "a": "Yusuf Samrin~",
+  "v": 0,
+  "d": "A study of Ibn Taymiyya's epistemology and ontology: how knowledge is grounded, what exists, and how his position answers the philosophers and the theologians."
+ },
+ "1001_20200319": {
+  "t": "A Thousand and One Ideas in Science, Earth, Space and Knowledge",
+  "a": "A popular reference~",
+  "v": 0,
+  "d": "A compendium of short entries on science and general knowledge: the earth, space, technology and everyday questions, written for curious readers."
+ },
+ "daerat-al-maaref-04": {
+  "t": "The Encyclopaedia of Islam (Arabic translation), vol. 4",
+  "a": "Translated into Arabic",
+  "v": 1,
+  "d": "Volume four of the Arabic Encyclopaedia of Islam: the alphabetical entries on persons, places and institutions, with their bibliographies."
+ },
+ "20220217_20220217_0308": {
+  "t": "Kitab Jil al-Ma'rifa",
+  "a": "A study~",
+  "v": 0,
+  "d": "A book on the knowledge generation: how information is produced, circulated and used, and what that means for education and work."
+ },
+ "m-w-j": {
+  "t": "Knowledge and Gender from Modernity to Tradition",
+  "a": "Abd al-Samad~",
+  "v": 0,
+  "d": "A study of the relation between knowledge and gender: the modern debates and their roots in the classical tradition."
+ },
+ "massarat_maarefa": {
+  "t": "Paths of Knowledge and Meaning",
+  "a": "Sabir al-Habasha~",
+  "v": 0,
+  "d": "Essays on knowledge and meaning: how concepts are formed, how they travel between cultures, and the problems of translation."
+ },
+ "daerat_maaref2": {
+  "t": "Scientific Encyclopaedia (vols. 2-4)",
+  "a": "Ahmad Muhammad Sabih~",
+  "v": 0,
+  "d": "Three volumes of a scientific encyclopaedia in Arabic: the physical and natural sciences explained for the general reader, with illustrations."
+ },
+ "037_20221120": {
+  "t": "Publications of 'Alam al-Ma'rifa",
+  "a": "Kuwait series catalogue",
+  "v": 1,
+  "d": "A listing of the Kuwaiti 'Alam al-Ma'rifa series: the titles published in the monthly book series, with authors and subjects, useful as a bibliography of modern Arabic thought."
+ },
+ "pdfarabic_92": {
+  "t": "Sharh al-Mufaddaliyyat (manuscript)",
+  "a": "Al-Marzubani (d. 384/994)~",
+  "v": 0,
+  "d": "A manuscript commentary on al-Mufaddal's anthology of pre-Islamic poems: the verses explained for their language, their occasions and their tribal setting."
+ },
+ "2_20200418_20200418_1942": {
+  "t": "Al-Taysir fi al-Qira'at al-Sab' (vol. 2)",
+  "a": "Abu Amr al-Dani (d. 444/1053)",
+  "v": 1,
+  "d": "The second volume of al-Dani's manual of the seven readings: the transmitters, their chains, and the differences between them verse by verse."
+ },
+ "21_20241112": {
+  "t": "The Late-Ten Nights in the Sacred Mosque (parts 1-23)",
+  "a": "A lecture series",
+  "v": 1,
+  "d": "A set of lectures delivered in the last ten nights of Ramadan at the Sacred Mosque: twenty-three parts of exhortation, jurisprudence and recitation."
+ },
+ "badis_201501": {
+  "t": "Sharh 'Arud al-Sawi",
+  "a": "Badis al-Satifi~",
+  "v": 0,
+  "d": "A commentary on a versified treatise on Arabic prosody: the metres, the feet and the permitted variations, explained line by line."
+ },
+ "ednan_20180115_2228": {
+  "t": "Al-Sirr al-Makshuf fi Tibb al-Huruf",
+  "a": "Abd al-Fattah al-Tukhi~",
+  "v": 0,
+  "d": "A treatise on the medicine of letters: the traditional practice of using letters and names in healing, described by a modern practitioner."
+ },
+ "1_20200225_20200225_2051": {
+  "t": "Al-Taqyid wa al-Idah Sharh Muqaddimat Ibn al-Salah (vol. 1)",
+  "a": "Al-Iraqi (d. 806/1404)",
+  "v": 1,
+  "d": "Al-Iraqi's commentary on Ibn al-Salah's introduction to hadith: the terminology explained, with examples and the additions the commentator makes."
+ },
+ "altafsir-almawdueiu": {
+  "t": "Encyclopaedia of Thematic Tafsir",
+  "a": "A collective work",
+  "v": 1,
+  "d": "A thematic commentary: for each subject the Qur'an treats, the verses are gathered from across the text and read together, with the reports and the scholars' views on each theme."
+ },
+ "Xboxgamer-4723": {
+  "t": "Encyclopaedia of Tafsir by Transmission",
+  "a": "Prepared by a research centre",
+  "v": 1,
+  "d": "A compilation of the transmitted commentary: the reports of the Companions and Successors gathered under each verse, with their sources, in one reference work."
+ },
+ "rain_bow2020_yahoo_201804": {
+  "t": "Al-Tashil li-'Ulum al-Tanzil (Tafsir Ibn Juzayy, Tayba edition)",
+  "a": "Ibn Juzayy al-Gharnati (d. 741/1340)",
+  "v": 1,
+  "d": "Another edition of Ibn Juzayy's tafsir: each sura opened with its purpose, vocabulary and rulings, then explained in compact Andalusian prose."
+ },
+ "alhelawy04": {
+  "t": "Dar' Ta'arud al-'Aql wa al-Naql",
+  "a": "Ibn Taymiyya (d. 728/1328)",
+  "v": 1,
+  "d": "Ibn Taymiyya's long argument that reason and revelation cannot contradict: the logical analysis of the claim, and the answers to the philosophers and the theologians who said they could."
+ },
+ "20220503_20220503_0223": {
+  "t": "Al-Adab fi al-Din",
+  "a": "Abu Hamid al-Ghazali (d. 505/1111)",
+  "v": 1,
+  "d": "A short book on the manners of religion: how to eat, speak, travel and keep company as a believer, drawn from the reports and given in al-Ghazali's plain style."
+ },
+ "aliaasas53_gmail_201707": {
+  "t": "Al-'Umda fi Sharh al-Burda",
+  "a": "Ibn Hajar al-Haytami (d. 974/1567)",
+  "v": 1,
+  "d": "A commentary on al-Busiri's poem in praise of the Prophet: the verses explained, the allusions unpacked, and the doctrine the poem carries set out."
+ },
+ "Fiqhislami_qdaya": {
+  "t": "Encyclopaedia of Islamic Fiqh and Contemporary Questions",
+  "a": "Wahba al-Zuhayli (d. 1436/2015)",
+  "v": 1,
+  "d": "A reference on the law and the questions of modern life: medical, financial and technological cases, each given with the positions of the schools and the reasoning."
+ },
+ "hadithwoloumh": {
+  "t": "Hadith and Its Sciences",
+  "a": "A collective text",
+  "v": 1,
+  "d": "A course in the sciences of hadith: the classification of reports, the criticism of chains, and the history of the collections, with the terminology explained."
+ },
+ "IslamSpirit-Fiqh-Hanafi-PDF-01": {
+  "t": "Encyclopaedia of Hanafi Fiqh (vol. 1)",
+  "a": "Collected Hanafi texts",
+  "v": 1,
+  "d": "The first volume of a compilation of Hanafi legal texts: the rulings of the school arranged by chapter, gathered from its standard works."
+ },
+ "IslamSpirit-Fiqh-Hanafi-PDF-02": {
+  "t": "Encyclopaedia of Hanafi Fiqh (vol. 2)",
+  "a": "Collected Hanafi texts",
+  "v": 1,
+  "d": "The second volume of the compilation: worship, transactions and family law as the Hanafi school settled them, with the evidences."
+ },
+ "MwswahAlsltanQabwsLasma002": {
+  "t": "Sultan Qaboos Encyclopaedia of Arab Names",
+  "a": "A reference work",
+  "v": 1,
+  "d": "An encyclopaedia of Arab personal names: their meanings, their roots and the tribes and places they connect to, arranged alphabetically."
+ },
+ "1-www.maktbah.net-1_202404": {
+  "t": "Bahjat al-Ma'rifa: Science (vol. 1)",
+  "a": "A collective encyclopaedia",
+  "v": 1,
+  "d": "The first volume of a general encyclopaedia: the sciences, their history and their methods, written for the general reader with illustrations."
+ },
+ "030712124573": {
+  "t": "Bayan al-Islam: Answers to Objections",
+  "a": "A collective work",
+  "v": 1,
+  "d": "A reference that answers the objections raised against Islam: each question stated, the answer given with its evidence, and the sources cited."
+ },
+ "mwsbtmkd": {
+  "t": "Encyclopaedia of Jerusalem and the Levant in the Hadith",
+  "a": "A thematic compilation",
+  "v": 1,
+  "d": "The reports on Jerusalem and the Levant gathered by subject: the virtues of the land, its history in the tradition, and the events foretold about it."
+ },
+ "olomnasb_ymail_2": {
+  "t": "Encyclopaedia of Lineages and Tribes in Sudan",
+  "a": "A reference work",
+  "v": 1,
+  "d": "A dictionary of Sudanese lineages and tribes: the families, their branches and their places, gathered from local histories and genealogies."
+ },
+ "mashrou3_al-nahdah": {
+  "t": "The Renaissance Project: Tools of Leadership (complete set)",
+  "a": "A series of studies",
+  "v": 1,
+  "d": "A series on building institutions and leadership in the Arab world: planning, management and the ethics of work, written for activists and organisers."
+ },
+ "20200917_20200917_1134": {
+  "t": "Qisas al-'Arab: An Encyclopaedia of Arab Anecdotes",
+  "a": "Collected by Yasir al-Hadi Hamid~",
+  "v": 0,
+  "d": "A large collection of Arab stories and anecdotes: the witty, the strange and the instructive, gathered by theme for reading and quotation."
+ },
+ "20190731_20190731_1212": {
+  "t": "Rihlat Ibn Hammadush al-Jaza'iri: Lisan al-Maqal fi al-Nuqul",
+  "a": "Ibn Hammadush al-Jaza'iri (d. 12th c. AH)~",
+  "v": 0,
+  "d": "The travel account of an Algerian scholar: his journey east, the teachers he met, and his observations on the cities and their people."
+ },
+ "1_20191023_20191023_1116": {
+  "t": "Al-Mustanir fi al-Qira'at al-'Ashr (vol. 1)",
+  "a": "Abu Tahir Ibn Suwar (d. 496/1102)~",
+  "v": 0,
+  "d": "A manual of the ten readings of the Qur'an: the transmitters, their chains, and the differences between them, arranged for the student of recitation."
+ },
+ "Literary.life.in.the.Arabian.Peninsula": {
+  "t": "Al-Hayat al-Adabiyya fi Jazirat al-'Arab",
+  "a": "Taha Hussein (d. 1973)",
+  "v": 1,
+  "d": "Taha Hussein's study of literary life in the Arabian Peninsula: the poetry of the tribes, the markets and the patrons, and the beginnings of Arabic letters."
+ },
+ "20210319_20210319_0742": {
+  "t": "Al-Luma' fi al-'Arabiyya",
+  "a": "Ibn Jinni (d. 392/1002)",
+  "v": 1,
+  "d": "A short grammar of Arabic by Ibn Jinni: the parts of speech, the cases and the structures, written as a concise manual for the student."
+ },
+ "ppbf4": {
+  "t": "Fath Alfiyyat Ibn Malik",
+  "a": "Sulayman al-Uyuni (contemporary)~",
+  "v": 0,
+  "d": "A teaching commentary on Ibn Malik's Alfiyya: each line parsed, the rule explained, and exercises added for the classroom."
+ },
+ "20210426_20210426_0859": {
+  "t": "Al-Jibal wa al-Amkinat wa al-Miyah",
+  "a": "al-Zamakhshari (d. 538/1144)",
+  "v": 1,
+  "d": "A geographical lexicon of mountains, places and waters named in Arabic poetry and tradition: the names, their locations and the verses that mention them."
+ },
+ "isdar_book110": {
+  "t": "Ayat al-Wudu': The Problem of Meaning between Reading and Grammar",
+  "a": "Ali al-Shahrastani (contemporary)~",
+  "v": 0,
+  "d": "A study of the ablution verse: how the readings and the grammar bear on its legal meaning, and how the schools read the same words differently."
+ },
+ "a1384n": {
+  "t": "The Image of Basra in al-Jahiz's al-Bukhala'",
+  "a": "Hani al-Imad~",
+  "v": 0,
+  "d": "A study of the city in al-Jahiz's misers: what the stories show of Basra's markets, its classes and its speech in the third century."
+ },
+ "alnamah-alkobra": {
+  "t": "Al-Ni'ma al-Kubra 'ala al-'Alam bi-Mawlid Sayyid Walad Adam",
+  "a": "Ibn Hajar al-Haytami (d. 974/1567)",
+  "v": 1,
+  "d": "A book on the birth of the Prophet: the reports of the event, its signs, and the celebrations and poems that grew around it in the later tradition."
+ },
+ "a2234n": {
+  "t": "Akhbar A'immat al-Amsar",
+  "a": "Ibn Abd al-Barr (d. 463/1071)~",
+  "v": 0,
+  "d": "Notices of the leading scholars of the early cities: the men of Mecca, Medina, Kufa and Basra, with what is reported of their lives and learning."
+ },
+ "20220208_20220208_1335": {
+  "t": "What Ibn Abd al-Barr Transmitted on Abu Hanifa",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of the reports Ibn Abd al-Barr cites against Abu Hanifa: the chains, the context, and how later scholars answered them."
+ },
+ "lehejat_aswat_ebin_ginny.pdf": {
+  "t": "Dialectal and Phonetic Studies in Ibn Jinni",
+  "a": "Husam Sa'id al-Nu'aymi~",
+  "v": 0,
+  "d": "A study of Ibn Jinni's work on the sounds and dialects of Arabic: what he recorded of the tribes' speech and how he explained the variation."
+ },
+ "fvcd3": {
+  "t": "Zamakhshari's Reflections: Sayir al-Misbah",
+  "a": "A study of al-Zamakhshari~",
+  "v": 0,
+  "d": "A study of al-Zamakhshari's exegetical method: how he reads the Qur'an through rhetoric and grammar, and where his Mu'tazili theology shows."
+ },
+ "almoamltv_gmail_20131225": {
+  "t": "Tarikh al-Hadith al-Nabawi",
+  "a": "Ali al-Shahrastani (contemporary)~",
+  "v": 0,
+  "d": "A history of the prophetic hadith: how the reports were transmitted, collected and criticised, from the first century to the classical collections."
+ },
+ "pdf_20201130": {
+  "t": "Intermediate Accounting (Kieso), vol. 1",
+  "a": "Donald Kieso, translated into Arabic",
+  "v": 1,
+  "d": "The first part of the standard intermediate accounting text in Arabic: the conceptual framework, the statements, and the measurement of assets and liabilities."
+ },
+ "maktabahtahmilkutub_yopmail_20151114": {
+  "t": "Al-Durr al-Nafis fi 'Aqa'id Asl al-Tawhid",
+  "a": "A creed primer~",
+  "v": 0,
+  "d": "A short statement of the foundations of belief: the unity of God, prophecy and the last day, set out in question-and-answer form for beginners."
+ },
+ "20201228_20201228_2225": {
+  "t": "Al-Nahw al-Wadih (complete)",
+  "a": "Ali al-Jarim and Mustafa Amin",
+  "v": 1,
+  "d": "The complete school grammar in one file: the rules from the simple sentence to the complex structures, with exercises and parsing practice."
+ },
+ "a1762n": {
+  "t": "Al-Nahw al-Shafi al-Shamil",
+  "a": "Mahmud Mughalisa~",
+  "v": 0,
+  "d": "A comprehensive Arabic grammar: the full system set out with the disagreements of the schools and exercises for the advanced student."
+ },
+ "almedaris_alnahwiyya_kadiga_alhadithy": {
+  "t": "The Grammatical Schools",
+  "a": "Khadija al-Hadithi (d. 2019)~",
+  "v": 0,
+  "d": "A study of the schools of Arabic grammar: Basra, Kufa and Baghdad, their methods, their disagreements and the reasons behind them."
+ },
+ "madrasa_kufa": {
+  "t": "The School of Kufa and Its Method in the Study of Language and Grammar",
+  "a": "A modern study~",
+  "v": 0,
+  "d": "A study of the Kufan grammarians: their sources, their method of reasoning, and the points on which they parted from the Basrans."
+ },
+ "plaintive27_gmail_20160726": {
+  "t": "Sirat Ali al-Zaybaq (the folk epic)",
+  "a": "Anonymous popular epic",
+  "v": 1,
+  "d": "A popular Arabic epic of the Mamluk period: the adventures of Ali al-Zaybaq, his tricks and his travels, as told in the market squares and the coffeehouses."
+ },
+ "way2sona_20170606_1639": {
+  "t": "Sirat al-Rasul for Children",
+  "a": "Mahmud al-Misri~",
+  "v": 0,
+  "d": "The life of the Prophet retold for children: the events in short chapters, with the language kept simple and the lessons drawn gently."
+ },
+ "20200118_20200118_1523": {
+  "t": "Al-Jawahir wa al-Durar fi Tarjamat Shaykh al-Islam Ibn Hajar",
+  "a": "Al-Sakhawi (d. 902/1497)",
+  "v": 1,
+  "d": "Al-Sakhawi's biography of his teacher Ibn Hajar: his education, his posts, his works and his character, written by a student who knew him closely."
+ },
+ "20191229_20191229_2134": {
+  "t": "Fi al-Lugha al-'Arabiyya (vol. 1)",
+  "a": "A collective text",
+  "v": 1,
+  "d": "A first volume of studies in Arabic: the language's structure, its history and its teaching, written for students of the discipline."
+ },
+ "Phonetics_201702.httpsphonetics-acoustics.blogspot.com": {
+  "t": "Arabic Phonetics: A Library and a Forum",
+  "a": "A collected reference",
+  "v": 1,
+  "d": "A compilation on Arabic phonetics: the sounds, their articulation, and the studies devoted to them, gathered as a reference for students."
+ },
+ "skrdieh_lau_20161225_1035": {
+  "t": "The History of Europe in the Middle Ages",
+  "a": "Morris Bishop, translated into Arabic",
+  "v": 1,
+  "d": "A history of medieval Europe: the fall of Rome, the church, feudalism and the cities, told as a narrative for the general reader."
  }
 }
