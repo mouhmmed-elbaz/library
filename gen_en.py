@@ -151,6 +151,13 @@ if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ 
 """ % (UI["about"], UI["about_p"], SITE, base, base, base, base)
 
 
+def lic_text(li):
+    li = (li or "").strip()
+    if not li or re.search(r"[\u0600-\u06FF]", li):
+        return "Rights as stated on the source page"
+    return li
+
+
 def write(path, text):
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -319,7 +326,7 @@ def main():
        ('<p class="sub">%s</p>' % esc(it["a"])) if it.get("a") else "",
        "".join("<span>%s</span>" % esc(m) for m in meta),
        esc(read), UI["read"], esc(pdf), UI["download"], esc(src), UI["source"],
-       esc(it["d"]), esc(src), UI["licence"], esc(it.get("li", "") or "as stated on the source page"),
+       esc(it["d"]), esc(src), UI["licence"], esc(lic_text(it.get("li", ""))),
        ar_url, "النسخة العربية", relhtml) + footer("../")
         page = head("%s — %s | %s" % (it["t"], it.get("a") or name, SITE), (it["d"] or "")[:155], url, "../",
                     '<script type="application/ld+json">%s</script>\n<link rel="alternate" hreflang="ar" href="%s">\n<link rel="alternate" hreflang="en" href="%s">\n'
