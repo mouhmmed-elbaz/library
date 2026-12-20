@@ -80,7 +80,7 @@ def head(title, desc, canonical, base, extra=""):
 <link rel="manifest" href="%smanifest.webmanifest">
 <link rel="icon" href="%sicon-192.png">
 <link rel="apple-touch-icon" href="%sicon-192.png">
-%s<link rel="stylesheet" href="%sstyle.css">
+%s<link rel="stylesheet" href="%sstyle.css?v=2">
 %s</head>
 <body>
 """ % (esc(title), esc(desc), esc(canonical), SITE, esc(title), esc(desc), esc(canonical),
@@ -392,7 +392,7 @@ def main():
     write("manifest.webmanifest", json.dumps(manifest, ensure_ascii=False, indent=1))
 
     sw = """/* مكتبة الباز — service worker */
-const V = 'lbaz-v3';
+const V = 'lbaz-v4';
 const SHELL = ['./', './index.html', './style.css', './app.js', './categories.html', './mushaf.html',
   './offline.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
