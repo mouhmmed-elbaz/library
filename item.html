@@ -122,6 +122,23 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
 .hero.compact p{display:none}
 .hero.compact .stats{margin-top:8px;gap:14px}
 .hero.compact .stats b{font-size:16px}
+/* generated book jackets (no external images) */
+.jacket{position:absolute;inset:0;display:flex;flex-direction:column;padding:12px 11px;background:linear-gradient(155deg,var(--c1),var(--c2));color:#f7f1df;text-align:center;overflow:hidden}
+.jacket::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:9px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.05))}
+.jacket::after{content:"";position:absolute;inset:6px;border:1px solid rgba(232,207,134,.3);border-radius:4px;pointer-events:none}
+.jacket .jt{font-size:13px;font-weight:700;line-height:1.55;margin:10px 4px 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.jacket .ja{font-size:10.5px;opacity:.86;margin:6px 4px 0;line-height:1.4;max-height:2.8em;overflow:hidden}
+.jacket .jc{font-size:9px;color:#e8cf86;margin-top:auto;padding-top:6px;border-top:1px solid rgba(232,207,134,.35);letter-spacing:.3px}
+.jacket.lg{padding:20px 16px}
+.jacket.lg .jt{font-size:18px;margin:18px 6px 0;-webkit-line-clamp:7;line-height:1.6}
+.jacket.lg .ja{font-size:12.5px;margin-top:10px}
+.jacket.lg .jc{font-size:11px;padding-top:9px}
+.jacket-wrap{aspect-ratio:3/4;max-width:230px;margin:0 auto;position:relative;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(14,59,46,.28)}
+.detail .bigcover{background:none;box-shadow:none;max-height:none;display:block;border-radius:14px}
+/* mushaf page */
+.mtop{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.mtop select{font:inherit;font-size:14px;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--ink);max-width:100%}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:7px;margin:12px 0 120px}
 
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e3b2e'/%3E%3Ctext x='32' y='45' font-size='36' font-family='serif' fill='%23c9a227' text-anchor='middle'%3E%D8%A8%3C/text%3E%3C/svg%3E">
@@ -155,6 +172,14 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
   }
   function mb(x) { return x ? (x >= 1 ? Math.round(x) + ' م.ب' : Math.round(x * 1024) + ' ك.ب') : ''; }
   var root = $('#detail');
+  var PAL = [["#0e3b2e","#1d6a4c"],["#3a2b16","#7a5c2a"],["#1b2a4a","#3c5a8a"],["#4a1f22","#8a3b3f"],["#243b2f","#4f6b4a"],["#2b2440","#514472"],["#123c44","#2b6b73"],["#402a1c","#7d5638"]];
+  function hue(id) { var h = 0; for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 9973; return h % PAL.length; }
+  function jacketHTML(it, catName) {
+    var p = PAL[hue(it.id)];
+    return '<span class="jacket lg" style="--c1:' + p[0] + ';--c2:' + p[1] + '"><span class="jt">' + esc(it.t) + '</span>' +
+      (it.a ? '<span class="ja">' + esc(it.a) + '</span>' : '') +
+      (catName ? '<span class="jc">' + esc(catName) + '</span>' : '') + '</span>';
+  }
 
   function fail(msg) { root.innerHTML = '<p class="empty">' + esc(msg) + '</p><p class="empty"><a class="btn alt" href="index.html">رجوع إلى المكتبة</a></p>'; }
 
@@ -173,8 +198,10 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
     return;
   }
 
+  var DET = {};
   var file = type === 'k' ? 'kids' : 'books';
-  getJSON(file).then(function (data) {
+  Promise.all([getJSON(file), fetch('details.json', { cache: 'force-cache' }).then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (res) {
+    var data = res[0]; DET = res[1][id] || {};
     var list = type === 'k' ? data.kids : data.books;
     var it = list.filter(function (x) { return x.id === id; })[0];
     if (!it) return fail('الكتاب غير موجود في الكتالوج.');
@@ -185,20 +212,22 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
     if (it.mb) meta.push(mb(it.mb));
     if (it.y) meta.push('سنة ' + ar(it.y));
     meta.push(catName);
-    var readUrl = 'reader.html?id=' + encodeURIComponent(it.id) + '&t=' + encodeURIComponent(it.t) + '&pdf=' + encodeURIComponent(it.pdf);
+    var pdfUrl = 'https://archive.org/download/' + encodeURIComponent(it.id) + '/' + (DET.pf || '');
+    var srcUrl = 'https://archive.org/details/' + encodeURIComponent(it.id);
+    var readUrl = 'reader.html?id=' + encodeURIComponent(it.id) + '&t=' + encodeURIComponent(it.t) + '&pdf=' + encodeURIComponent(pdfUrl);
     root.innerHTML =
-      '<div><div class="bigcover"><img src="https://archive.org/services/img/' + encodeURIComponent(it.id) + '" alt="غلاف ' + esc(it.t) + '" onerror="this.remove()"></div></div>' +
+      '<div><div class="bigcover jacket-wrap">' + jacketHTML(it, catName) + '</div></div>' +
       '<div><h1>' + esc(it.t) + '</h1>' +
       (it.a ? '<p class="sub">' + esc(it.a) + '</p>' : '') +
       '<div class="meta">' + meta.map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' +
       '<div class="acts"><a class="btn" href="' + readUrl + '">اقرأ الآن</a>' +
-      '<a class="btn alt" href="' + esc(it.pdf) + '" target="_blank" rel="noopener">تحميل PDF</a>' +
-      '<a class="btn alt" href="' + esc(it.src) + '" target="_blank" rel="noopener">صفحة المصدر</a></div>' +
-      (it.d && it.d.length > 25 ? '<div class="panel"><h2>نبذة</h2><p>' + esc(it.d) + '</p></div>' : '') +
+      '<a class="btn alt" href="' + pdfUrl + '" target="_blank" rel="noopener">تحميل PDF</a>' +
+      '<a class="btn alt" href="' + srcUrl + '" target="_blank" rel="noopener">صفحة المصدر</a></div>' +
+      (DET.d && DET.d.length > 25 ? '<div class="panel"><h2>نبذة</h2><p>' + esc(DET.d) + '</p></div>' : '') +
       '<div class="panel src"><h2>المصدر والرخصة</h2>' +
-      '<p>المصدر: أرشيف الإنترنت (archive.org) — <a href="' + esc(it.src) + '" target="_blank" rel="noopener">صفحة الكتاب</a></p>' +
-      '<p>الرخصة: ' + esc(it.lic) + (it.licu ? ' — <a href="' + esc(it.licu) + '" target="_blank" rel="noopener">تفاصيل الرخصة</a>' : '') + '</p>' +
-      (it.rights ? '<p>ملاحظة الحقوق كما وردت في المصدر: ' + esc(it.rights) + '</p>' : '') +
+      '<p>المصدر: أرشيف الإنترنت (archive.org) — <a href="' + srcUrl + '" target="_blank" rel="noopener">صفحة الكتاب</a></p>' +
+      '<p>الرخصة: ' + esc(it.li) + (DET.u ? ' — <a href="' + esc(DET.u) + '" target="_blank" rel="noopener">تفاصيل الرخصة</a>' : '') + '</p>' +
+      (DET.r ? '<p>ملاحظة الحقوق كما وردت في المصدر: ' + esc(DET.r) + '</p>' : '') +
       '<p class="note">نحن لا نستضيف ملفات الكتب؛ القراءة والتحميل يتمّان من أرشيف الإنترنت مباشرة. راجع صفحة المصدر قبل أي استخدام تجاري.</p></div>' +
       '</div>';
 

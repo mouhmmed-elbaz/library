@@ -123,6 +123,23 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
 .hero.compact p{display:none}
 .hero.compact .stats{margin-top:8px;gap:14px}
 .hero.compact .stats b{font-size:16px}
+/* generated book jackets (no external images) */
+.jacket{position:absolute;inset:0;display:flex;flex-direction:column;padding:12px 11px;background:linear-gradient(155deg,var(--c1),var(--c2));color:#f7f1df;text-align:center;overflow:hidden}
+.jacket::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:9px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.05))}
+.jacket::after{content:"";position:absolute;inset:6px;border:1px solid rgba(232,207,134,.3);border-radius:4px;pointer-events:none}
+.jacket .jt{font-size:13px;font-weight:700;line-height:1.55;margin:10px 4px 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.jacket .ja{font-size:10.5px;opacity:.86;margin:6px 4px 0;line-height:1.4;max-height:2.8em;overflow:hidden}
+.jacket .jc{font-size:9px;color:#e8cf86;margin-top:auto;padding-top:6px;border-top:1px solid rgba(232,207,134,.35);letter-spacing:.3px}
+.jacket.lg{padding:20px 16px}
+.jacket.lg .jt{font-size:18px;margin:18px 6px 0;-webkit-line-clamp:7;line-height:1.6}
+.jacket.lg .ja{font-size:12.5px;margin-top:10px}
+.jacket.lg .jc{font-size:11px;padding-top:9px}
+.jacket-wrap{aspect-ratio:3/4;max-width:230px;margin:0 auto;position:relative;border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(14,59,46,.28)}
+.detail .bigcover{background:none;box-shadow:none;max-height:none;display:block;border-radius:14px}
+/* mushaf page */
+.mtop{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.mtop select{font:inherit;font-size:14px;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--ink);max-width:100%}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:7px;margin:12px 0 120px}
 
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e3b2e'/%3E%3Ctext x='32' y='45' font-size='36' font-family='serif' fill='%23c9a227' text-anchor='middle'%3E%D8%A8%3C/text%3E%3C/svg%3E">
@@ -164,6 +181,7 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
 
   <section id="view-recit" class="hidden">
     <div class="shead"><h2>تلاوات القرآن الكريم</h2><span class="cnt" id="rec-count"></span></div>
+    <div class="acts" style="margin:10px 0 4px"><a class="btn" href="mushaf.html">استمع للقرآن كاملًا — ١١٤ سورة</a></div>
     <p class="note">اختر قارئًا ثم السورة. الصوت يُبث من خدمة mp3quran مباشرة، فالتلاوة تعمل على النت الضعيف بدون تحميل مسبق.</p>
     <div class="rlist" id="rec-list"></div>
     <div id="rec-panel" class="hidden">
@@ -242,16 +260,23 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
   function mb(x) { return x ? (x >= 1 ? Math.round(x) + ' م.ب' : Math.round(x * 1024) + ' ك.ب') : ''; }
 
   /* ---------- cards ---------- */
+  var PAL = [["#0e3b2e","#1d6a4c"],["#3a2b16","#7a5c2a"],["#1b2a4a","#3c5a8a"],["#4a1f22","#8a3b3f"],["#243b2f","#4f6b4a"],["#2b2440","#514472"],["#123c44","#2b6b73"],["#402a1c","#7d5638"]];
+  function hue(id) { var h = 0; for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 9973; return h % PAL.length; }
+  function jacket(it) {
+    var p = PAL[hue(it.id || it.yt || it.t)];
+    return '<span class="jacket" style="--c1:' + p[0] + ';--c2:' + p[1] + '">' +
+      '<span class="jt">' + esc(it.t) + '</span>' +
+      (it.a ? '<span class="ja">' + esc(it.a) + '</span>' : '') +
+      (it.catName ? '<span class="jc">' + esc(it.catName) + '</span>' : '') + '</span>';
+  }
   function card(it, type) {
     var meta = [];
     if (it.p) meta.push(ar(it.p) + ' صفحة');
     if (it.mb) meta.push(mb(it.mb));
-    if (it.catName) meta.push(it.catName);
     var t = type === 'k' ? 'k' : 'b';
-    return '<article class="card"><a class="cover" href="item.html?id=' + encodeURIComponent(it.id) + '&t=' + t + '">' +
-      '<span class="ph">' + esc(it.t.slice(0, 60)) + '</span>' +
-      '<img src="https://archive.org/services/img/' + encodeURIComponent(it.id) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' +
-      '</a><div class="body"><h3><a href="item.html?id=' + encodeURIComponent(it.id) + '&t=' + t + '">' + esc(it.t) + '</a></h3>' +
+    var href = 'item.html?id=' + encodeURIComponent(it.id) + '&t=' + t;
+    return '<article class="card"><a class="cover" href="' + href + '">' + jacket(it) + '</a>' +
+      '<div class="body"><h3><a href="' + href + '">' + esc(it.t) + '</a></h3>' +
       (it.a ? '<p class="by">' + esc(it.a) + '</p>' : '') +
       '<p class="mt">' + esc(meta.join(' · ')) + '</p></div></article>';
   }
@@ -318,7 +343,6 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
     var L = DATA.docs || [];
     $('#docs-grid').innerHTML = L.map(function (d) {
       return '<article class="card"><a class="cover" href="item.html?id=' + encodeURIComponent(d.yt) + '&t=d" style="aspect-ratio:16/9">' +
-        '<span class="ph">' + esc(d.t.slice(0, 50)) + '</span>' +
         '<img src="https://i.ytimg.com/vi/' + encodeURIComponent(d.yt) + '/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">' +
         '</a><div class="body"><h3><a href="item.html?id=' + encodeURIComponent(d.yt) + '&t=d">' + esc(d.t) + '</a></h3>' +
         '<p class="by">' + esc(d.ch) + '</p><p class="mt">وثائقي</p></div></article>';
