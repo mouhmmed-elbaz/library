@@ -87,10 +87,11 @@ def head(title, desc, canonical, base, extra=""):
        base, base, base, VERIFY, base, extra)
 
 
-def header(base, active=""):
+def header(base, active="", lang_href=None):
     def t(key, label, href):
         cur = ' aria-current="page"' if key == active else ""
         return '<a href="%s" data-tab="%s"%s>%s</a>' % (href, key, cur, label)
+    LANG = ('<a href="%s" data-tab="lang" hreflang="en" lang="en">English</a>' % lang_href) if lang_href else ""
     return """<header class="site">
   <div class="wrap">
     <div class="hd">
@@ -106,6 +107,7 @@ def header(base, active=""):
       %s
       %s
       %s
+      %s
     </nav>
   </div>
 </header>
@@ -114,7 +116,8 @@ def header(base, active=""):
        t("recit", "التلاوات", base + "index.html#recitations"),
        t("mushaf", "استمع للقرآن كامل", base + "mushaf.html"),
        t("kids", "حكايات أطفال", base + "index.html#kids"),
-       t("docs", "وثائقيات", base + "index.html#docs"))
+       t("docs", "وثائقيات", base + "index.html#docs"),
+       LANG)
 
 
 def FOOTER(base=""):
@@ -183,6 +186,10 @@ def main():
             VERIFY = '<meta name="google-site-verification" content="%s">\n' % esc(code)
     cat = json.load(open(os.path.join(ROOT, "data", "catalog.json"), encoding="utf-8"))
     det = json.load(open(os.path.join(ROOT, "data", "details.json"), encoding="utf-8"))
+    en_ids = set()
+    _ef = os.path.join(ROOT, "data", "en_books.json")
+    if os.path.exists(_ef):
+        en_ids = set(json.load(open(_ef, encoding="utf-8")).keys())
     cats = cat["cats"]
     books, kids, docs, reciters = cat["books"], cat["kids"], cat["docs"], cat["reciters"]
     if os.path.isdir(OUT):
@@ -241,7 +248,8 @@ def main():
                     '<article class="card"><a class="cover" href="%s.html">%s</a><div class="body"><h3><a href="%s.html">%s</a></h3>%s</div></article>'
                     % (x["id"], jacket(x, cat_name), x["id"], esc(x["t"]),
                        ('<p class="by">%s</p>' % esc(x["a"])) if x.get("a") else "") for x in rel))
-        body = header("../") + """<main class="wrap">
+        _en = ("../en/book/%s.html" % it["id"]) if it["id"] in en_ids else None
+        body = header("../", "", _en) + """<main class="wrap">
 <div class="detail">
   <div><div class="bigcover jacket-wrap">%s</div></div>
   <div>
@@ -271,7 +279,8 @@ def main():
        esc(it.get("li", "")), (' — <a href="%s" rel="noopener">تفاصيل الرخصة</a>' % esc(d["u"])) if d.get("u") else "",
        ('<p>ملاحظة الحقوق كما وردت في المصدر: %s</p>' % esc(d.get("r"))) if d.get("r") else "",
        relhtml) + FOOTER("../")
-        page = head(title, desc, url, "../",
+        _hl = ('<link rel="alternate" hreflang="en" href="%s/en/book/%s.html">\n' % (BASE_URL, it["id"])) if it["id"] in en_ids else ""
+        page = head(title, desc, url, "../", _hl +
                     jsonld(ld) + jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                         {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": BASE_URL + "/"},
                         {"@type": "ListItem", "position": 2, "name": cat_name, "item": "%s/cat/%s.html" % (BASE_URL, it.get("c", ""))},
@@ -328,13 +337,15 @@ def main():
               "description": desc, "inLanguage": "ar",
               "mainEntity": {"@type": "ItemList", "numberOfItems": len(items),
                              "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": "%s/book/%s.html" % (BASE_URL, x["id"]), "name": x["t"]} for i, x in enumerate(items[:40])]}}
-        body = header("../", "books") + """<main class="wrap">
+        _encat = ("../en/cat/%s.html" % key) if any(x["id"] in en_ids for x in items) else None
+        _hlc = ('<link rel="alternate" hreflang="en" href="%s/en/cat/%s.html">\n' % (BASE_URL, key)) if _encat else ""
+        body = header("../", "books", _encat) + """<main class="wrap">
 <div class="shead"><h2>%s</h2><span class="cnt">%s كتابًا</span></div>
 <p class="note">%s</p>
 <div class="grid">%s</div>
 </main>
 """ % (esc(name), ar(len(items)), esc(intro), cards) + FOOTER("../")
-        write("cat/%s.html" % key, head(title, desc, url, "../", jsonld(ld)) + body)
+        write("cat/%s.html" % key, head(title, desc, url, "../", _hlc + jsonld(ld)) + body)
         urls.append((url, "0.8"))
         cat_cards.append('<article class="card"><div class="body" style="padding:16px"><h3 style="font-size:17px"><a href="cat/%s.html">%s</a></h3><p class="by">%s كتابًا</p><p class="mt">%s</p></div></article>'
                          % (key, esc(name), ar(len(items)), esc(intro[:110] + "…")))
@@ -343,8 +354,8 @@ def main():
     curl = BASE_URL + "/categories.html"
     write("categories.html", head("كل التصنيفات — %s كتابًا في %s تصنيفًا | %s" % (ar(len(books)), ar(len(cats)), SITE),
                                   "تصفّح كل تصنيفات مكتبة الباز: القرآن والتفسير، الحديث، الفقه، التاريخ، الأدب، اللغة، الفلسفة، الموسوعات وغيرها.",
-                                  curl, "", jsonld({"@context": "https://schema.org", "@type": "CollectionPage", "name": "تصنيفات مكتبة الباز", "url": curl})) +
-          header("") + '<main class="wrap"><div class="shead"><h2>كل التصنيفات</h2><span class="cnt">%s كتابًا</span></div><div class="grid">%s</div></main>' % (ar(len(books)), "".join(cat_cards)) + FOOTER(""))
+                                  curl, "", '<link rel="alternate" hreflang="en" href="%s/en/categories.html">\n' % BASE_URL + jsonld({"@context": "https://schema.org", "@type": "CollectionPage", "name": "تصنيفات مكتبة الباز", "url": curl})) +
+          header("", "", "en/categories.html") + '<main class="wrap"><div class="shead"><h2>كل التصنيفات</h2><span class="cnt">%s كتابًا</span></div><div class="grid">%s</div></main>' % (ar(len(books)), "".join(cat_cards)) + FOOTER(""))
     urls.append((curl, "0.9"))
 
     # ---- home ----
@@ -354,9 +365,10 @@ def main():
         "مكتبة عربية مجانية: %s كتابًا في %s تصنيفًا تُقرأ من أرشيف الإنترنت، %s قارئًا للقرآن، %s حكاية أطفال، و%s وثائقيًا. بلا إعلانات وبلا اشتراك."
         % (ar(len(books)), ar(len(cats)), ar(len(reciters)), ar(len(kids)), ar(len(docs))),
         BASE_URL + "/", "",
+        '<link rel="alternate" hreflang="en" href="%s/en/">\n' % BASE_URL +
         jsonld({"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE_URL + "/", "inLanguage": "ar",
                 "description": "مكتبة عربية مجانية للكتب والتلاوات وحكايات الأطفال."})))
-    home = home.replace("<!--BODY-->", header("", "books"))
+    home = home.replace("<!--BODY-->", header("", "books", "en/index.html"))
     write("index.html", home)
     urls.append((BASE_URL + "/", "1.0"))
     urls.append((BASE_URL + "/mushaf.html", "0.7"))
@@ -406,7 +418,7 @@ self.addEventListener('fetch', e => {
 });
 """
     write("sw.js", sw)
-    write("robots.txt", "User-agent: *\nAllow: /\nDisallow: /library/reader.html\nDisallow: /library/item.html\n\nSitemap: %s/sitemap.xml\n" % BASE_URL)
+    write("robots.txt", "User-agent: *\nAllow: /\nDisallow: /library/reader.html\nDisallow: /library/item.html\n\nSitemap: %s/sitemap.xml\nSitemap: %s/sitemap-en.xml\n" % (BASE_URL, BASE_URL))
     today = "2026-12-20"
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, pr in urls:
