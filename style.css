@@ -131,3 +131,7 @@ footer.site a{color:#e8d9a6;text-decoration:underline}
 .mtop{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
 .mtop select{font:inherit;font-size:14px;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--ink);max-width:100%}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:7px;margin:12px 0 120px}
+
+/* English edition (LTR) */
+body.en .searchbox input{padding:10px 14px 10px 40px}
+body.en .searchbox .ico{inset-inline-start:12px}
