@@ -81,7 +81,8 @@ def head(title, desc, canonical, base, extra=""):
 <link rel="icon" href="%sicon-192.png">
 <link rel="apple-touch-icon" href="%sicon-192.png">
 %s<link rel="stylesheet" href="%sstyle.css?v=2">
-%s</head>
+%s<script data-goatcounter="https://elbaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
 <body>
 """ % (esc(title), esc(desc), esc(canonical), SITE, esc(title), esc(desc), esc(canonical),
        base, base, base, VERIFY, base, extra)
@@ -127,6 +128,7 @@ def FOOTER(base=""):
     <p>مكتبة الباز تجمع كتبًا عربية متاحة للقراءة المجانية من <a href="https://archive.org" rel="noopener">أرشيف الإنترنت</a>، وتلاوات من <a href="https://mp3quran.net" rel="noopener">mp3quran</a>، ووثائقيات من قنواتها الأصلية على يوتيوب.</p>
     <p>لا نستضيف ملفات محفوظة الحقوق. كل كتاب يعرض مصدره وحالة رخصته، والقراءة والتحميل يتمّان من صفحة المصدر نفسها. إن كان عمل تخصك حقوقه وتريد إزالته، راسلنا ونحذفه فورًا.</p>
     <p class="credit">مكتبة الباز · <a href="%sindex.html">الرئيسية</a> · <a href="%scategories.html">التصنيفات</a> · بلا إعلانات وبلا اشتراك</p>
+    <p class="credit">مواقع تانية: <a href="https://mohamed-elbaz-accountant.netlify.app/">محمد الباز · محاسب</a> · <a href="https://mouhmmed-elbaz.github.io/hesabat/">حاسبات مالية</a> · <a href="https://mouhmmed-elbaz.github.io/tools/">أدوات مجانية</a> · <a href="https://mouhmmed-elbaz.github.io/cinema/">سينما الباز</a></p>
   </div>
 </footer>
 <script>

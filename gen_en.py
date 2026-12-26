@@ -100,7 +100,8 @@ def head(title, desc, canonical, base, extra=""):
 <link rel="icon" href="%sicon-192.png">
 <link rel="apple-touch-icon" href="%sicon-192.png">
 <link rel="stylesheet" href="%sstyle.css?v=2">
-%s</head>
+%s<script data-goatcounter="https://elbaz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
 <body class="en">
 """ % (esc(title), esc(desc), esc(canonical), SITE, esc(title), esc(desc), esc(canonical),
        base, base, base, base, extra)
