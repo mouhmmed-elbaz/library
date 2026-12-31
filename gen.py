@@ -127,7 +127,7 @@ def FOOTER(base=""):
     <h2>عن المكتبة</h2>
     <p>مكتبة الباز تجمع كتبًا عربية متاحة للقراءة المجانية من <a href="https://archive.org" rel="noopener">أرشيف الإنترنت</a>، وتلاوات من <a href="https://mp3quran.net" rel="noopener">mp3quran</a>، ووثائقيات من قنواتها الأصلية على يوتيوب.</p>
     <p>لا نستضيف ملفات محفوظة الحقوق. كل كتاب يعرض مصدره وحالة رخصته، والقراءة والتحميل يتمّان من صفحة المصدر نفسها. إن كان عمل تخصك حقوقه وتريد إزالته، راسلنا ونحذفه فورًا.</p>
-    <p class="credit">مكتبة الباز · <a href="%sindex.html">الرئيسية</a> · <a href="%scategories.html">التصنيفات</a> · بلا إعلانات وبلا اشتراك</p>
+    <p class="credit">مكتبة الباز · <a href="%sindex.html">الرئيسية</a> · <a href="%scategories.html">التصنيفات</a> · <a href="%sall.html">كل الكتب</a> · بلا إعلانات وبلا اشتراك</p>
     <p class="credit">مواقع تانية: <a href="https://mohamed-elbaz-accountant.netlify.app/">محمد الباز · محاسب</a> · <a href="https://mouhmmed-elbaz.github.io/hesabat/">حاسبات مالية</a> · <a href="https://mouhmmed-elbaz.github.io/tools/">أدوات مجانية</a> · <a href="https://mouhmmed-elbaz.github.io/cinema/">سينما الباز</a></p>
   </div>
 </footer>
@@ -136,7 +136,7 @@ if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ 
 </script>
 </body>
 </html>
-""" % (base, base, base)
+""" % (base, base, base, base)
 
 
 def short_desc(it, cat_name):
@@ -359,6 +359,43 @@ def main():
                                   curl, "", '<link rel="alternate" hreflang="en" href="%s/en/categories.html">\n' % BASE_URL + jsonld({"@context": "https://schema.org", "@type": "CollectionPage", "name": "تصنيفات مكتبة الباز", "url": curl})) +
           header("", "", "en/categories.html") + '<main class="wrap"><div class="shead"><h2>كل التصنيفات</h2><span class="cnt">%s كتابًا</span></div><div class="grid">%s</div></main>' % (ar(len(books)), "".join(cat_cards)) + FOOTER(""))
     urls.append((curl, "0.9"))
+
+    # ---- كل الكتب: فهرس HTML ثابت (مسار زحف لمحركات البحث) ----
+    aurl = BASE_URL + "/all.html"
+    secs = []
+    for key, name in cats.items():
+        items = [b for b in books if b.get("c") == key]
+        if not items:
+            continue
+        lis = "".join(
+            '<li><a href="book/%s.html">%s</a>%s</li>'
+            % (x["id"], esc(x["t"]), (' <span class="by">— %s</span>' % esc(x["a"])) if x.get("a") else "")
+            for x in items)
+        secs.append('<section id="%s"><h2><a href="cat/%s.html">%s</a> <span class="cnt">%s كتابًا</span></h2>'
+                    '<ul style="list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 18px">%s</ul></section>'
+                    % (key, key, esc(name), ar(len(items)), lis))
+    if kids:
+        klis = "".join('<li><a href="kid/%s.html">%s</a></li>' % (x["id"], esc(x["t"])) for x in kids)
+        secs.append('<section id="kids"><h2>حكايات أطفال <span class="cnt">%s</span></h2>'
+                    '<ul style="list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 18px">%s</ul></section>'
+                    % (ar(len(kids)), klis))
+    if docs:
+        dlis = "".join('<li><a href="doc/%s.html">%s</a></li>' % (x["yt"], esc(x["t"])) for x in docs)
+        secs.append('<section id="docs"><h2>وثائقيات <span class="cnt">%s</span></h2>'
+                    '<ul style="list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 18px">%s</ul></section>'
+                    % (ar(len(docs)), dlis))
+    nav = " ".join('<a class="btn alt" href="#%s">%s</a>' % (key, esc(name)) for key, name in cats.items())
+    adesc = ("فهرس كل كتب مكتبة الباز (%s كتابًا) مقسّمة على %s تصنيفًا، مع لينك مباشر لكل كتاب للقراءة والتحميل من أرشيف الإنترنت."
+             % (ar(len(books)), ar(len(cats))))
+    write("all.html", head("كل الكتب — فهرس %s كتابًا في مكتبة الباز" % ar(len(books)), adesc, aurl, "",
+                           jsonld({"@context": "https://schema.org", "@type": "CollectionPage",
+                                   "name": "كل كتب مكتبة الباز", "url": aurl, "inLanguage": "ar",
+                                   "description": adesc})) +
+          header("", "books") +
+          '<main class="wrap"><div class="shead"><h2>كل الكتب</h2><span class="cnt">%s كتابًا</span></div>'
+          '<p class="note">%s</p><div class="acts" style="margin:10px 0 16px;flex-wrap:wrap">%s</div>%s</main>'
+          % (ar(len(books)), esc(adesc), nav, "".join(secs)) + FOOTER(""))
+    urls.append((aurl, "0.9"))
 
     # ---- home ----
     home = open(os.path.join(ROOT, "index_template.html"), encoding="utf-8").read()
